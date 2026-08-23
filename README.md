@@ -81,4 +81,25 @@ provenance. It needs `beautifulsoup4` and `lxml`.
 ## Deploy
 
 Push to `main`. `.github/workflows/deploy.yml` builds and publishes to Pages.
-The custom domain lives in `public/CNAME`.
+The custom domain lives in `public/CNAME` and in the repo's Pages settings.
+
+### DNS
+
+`austincai.com` was bought through Weebly but its DNS is hosted at
+register.com. Point it at GitHub:
+
+| Host | Type | Value |
+|---|---|---|
+| `@` | A | `185.199.108.153` |
+| `@` | A | `185.199.109.153` |
+| `@` | A | `185.199.110.153` |
+| `@` | A | `185.199.111.153` |
+| `www` | CNAME | `austincai.github.io` |
+
+Replace the existing apex A record (`199.34.228.159`, Weebly) and the `www` A
+record pointing at the same address. AAAA records are optional:
+`2606:50c0:8000::153` through `2606:50c0:8003::153`.
+
+Once DNS resolves, GitHub issues the TLS certificate on its own; turn on
+**Enforce HTTPS** in Settings → Pages after it appears. Until then the apex
+serves over HTTP and `austincai.github.io/austincai-art/` redirects to it.
