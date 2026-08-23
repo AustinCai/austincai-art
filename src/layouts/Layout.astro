@@ -1,0 +1,79 @@
+---
+import Blocks from "../components/Blocks.astro";
+import Nav from "../components/Nav.astro";
+import { nav, siteTitle, type Page } from "../data/pages";
+import "../styles/global.css";
+
+interface Props {
+  page: Page;
+}
+
+const { page } = Astro.props;
+const href = page.slug ? `/${page.slug}.html` : "/";
+const img = (path: string) => `/images/${path}`;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{page.slug ? `${page.title} - ${siteTitle}` : `${siteTitle} - ${page.title}`}</title>
+    <link rel="canonical" href={new URL(href, Astro.site)} />
+  </head>
+  <body>
+    {
+      page.background && (
+        <div
+          class="page-bg"
+          style={{
+            backgroundImage: `url("${img(page.background)}")`,
+            backgroundPosition: page.backgroundPosition,
+          }}
+        />
+      )
+    }
+
+    <header class="site-header">
+      <div class="site-header-inner">
+        <p class="site-title"><a href="/">{siteTitle}</a></p>
+        <nav class="site-nav" aria-label="Main">
+          <Nav items={nav} current={href} />
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      {
+        page.banner && (
+          <div
+            class="banner"
+            style={{ backgroundImage: `url("${img(page.banner.background)}")` }}
+          >
+            <h1>{page.banner.title}</h1>
+          </div>
+        )
+      }
+
+      {
+        page.sections.map((section) => (
+          <section
+            class:list={["section", { "section--bg": section.background }]}
+            style={section.background && {
+              backgroundImage: `url("${img(section.background)}")`,
+              backgroundPosition: section.backgroundPosition,
+            }}
+          >
+            <div class="section-inner">
+              <Blocks blocks={section.blocks} />
+            </div>
+          </section>
+        ))
+      }
+    </main>
+
+    <footer class="site-footer">
+      <p>{siteTitle} &middot; Austin Cai</p>
+    </footer>
+  </body>
+</html>

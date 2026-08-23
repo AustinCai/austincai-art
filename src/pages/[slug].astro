@@ -1,0 +1,14 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { pages, type Page } from "../data/pages";
+
+export function getStaticPaths() {
+  return pages
+    .filter((page) => page.slug !== "")
+    .map((page) => ({ params: { slug: page.slug }, props: { page } }));
+}
+
+const { page } = Astro.props as { page: Page };
+---
+
+<Layout page={page} />

@@ -1,0 +1,80 @@
+---
+import type { Block } from "../data/pages";
+
+interface Props {
+  blocks: Block[];
+}
+
+const { blocks } = Astro.props;
+const img = (path: string) => `/images/${path}`;
+---
+
+{
+  blocks.map((block) => {
+    switch (block.type) {
+      case "title":
+        return <h1 class="section-title">{block.text}</h1>;
+
+      case "text":
+        return <div class="prose" set:html={block.html} />;
+
+      case "button":
+        return (
+          <a class="button" href={block.href}>
+            {block.label}
+          </a>
+        );
+
+      case "socials":
+        return (
+          <p class="socials">
+            {block.links.map((link) => (
+              <a href={link.href} rel="me noopener" target="_blank">
+                {link.label}
+              </a>
+            ))}
+          </p>
+        );
+
+      case "image":
+        // Where Weebly linked a higher-resolution upload behind the displayed
+        // image, keep that link — it is the only route to the full original.
+        return (
+          <figure class="artwork">
+            {block.full ? (
+              <a href={img(block.full)}>
+                <img src={img(block.src)} alt={block.alt || ""} loading="lazy" />
+              </a>
+            ) : (
+              <img src={img(block.src)} alt={block.alt || ""} loading="lazy" />
+            )}
+            {block.full && <figcaption>Click for full resolution</figcaption>}
+          </figure>
+        );
+
+      case "youtube":
+        return (
+          <div class="video">
+            <iframe
+              src={`https://www.youtube.com/embed/${block.id}`}
+              title="YouTube video"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            />
+          </div>
+        );
+
+      case "gallery":
+        return (
+          <div class="gallery">
+            {block.images.map((frame) => (
+              <a href={img(frame.full ?? frame.src)}>
+                <img src={img(frame.src)} alt="" loading="lazy" />
+              </a>
+            ))}
+          </div>
+        );
+    }
+  })
+}

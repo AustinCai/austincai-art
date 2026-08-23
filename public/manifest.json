@@ -1,0 +1,1797 @@
+{
+  "source": "https://austincai.weebly.com",
+  "pages": [
+    "about.html",
+    "ambivalent.html",
+    "as-we-reach.html",
+    "doodles.html",
+    "figure-drawings.html",
+    "illustration.html",
+    "index.html",
+    "installation.html",
+    "levity.html",
+    "life-and-death.html",
+    "neon-form.html",
+    "no.html",
+    "organic-machinery.html",
+    "performance.html",
+    "seated-one.html",
+    "seated-series.html",
+    "seated-three.html",
+    "seated-two.html",
+    "toilet-tapestry.html",
+    "waterbottles.html"
+  ],
+  "references": {
+    "/uploads/4/5/0/5/45055093/10897052-760229604122839-1517227297709275464-n.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/12049618-758846400927826-8319067347778387817-n.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/12107930-757848021027664-2825866601171241366-n.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/an_idea_whose_time_has_come_1.jpg": {
+      "pages": [
+        "levity.html"
+      ],
+      "roles": [
+        "link",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/angles_of_character_1.jpg": {
+      "pages": [
+        "seated-one.html"
+      ],
+      "roles": [
+        "link",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/austin_orig.jpg": {
+      "pages": [
+        "performance.html"
+      ],
+      "roles": [
+        "img",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/background-images/1177299642.jpg": {
+      "pages": [
+        "installation.html"
+      ],
+      "roles": [
+        "background",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/background-images/1304493009.jpg": {
+      "pages": [
+        "about.html",
+        "doodles.html",
+        "levity.html",
+        "neon-form.html",
+        "no.html",
+        "organic-machinery.html",
+        "performance.html",
+        "seated-one.html",
+        "seated-three.html",
+        "seated-two.html",
+        "toilet-tapestry.html",
+        "waterbottles.html"
+      ],
+      "roles": [
+        "background",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/background-images/1804594535.jpg": {
+      "pages": [
+        "ambivalent.html"
+      ],
+      "roles": [
+        "background",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/background-images/1925466721.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "background"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/background-images/1971991878.jpg": {
+      "pages": [
+        "index.html"
+      ],
+      "roles": [
+        "background",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/background-images/23310715.jpg": {
+      "pages": [
+        "seated-series.html"
+      ],
+      "roles": [
+        "background",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/background-images/240719816.jpg": {
+      "pages": [
+        "illustration.html"
+      ],
+      "roles": [
+        "background",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/background-images/330476909.jpg": {
+      "pages": [
+        "as-we-reach.html"
+      ],
+      "roles": [
+        "background",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/background-images/553148164.jpg": {
+      "pages": [
+        "index.html"
+      ],
+      "roles": [
+        "background"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/background-images/557694717.jpg": {
+      "pages": [
+        "life-and-death.html"
+      ],
+      "roles": [
+        "background",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/background-images/630463233.jpg": {
+      "pages": [
+        "index.html"
+      ],
+      "roles": [
+        "background"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/background-images/755453939.jpg": {
+      "pages": [
+        "figure-drawings.html"
+      ],
+      "roles": [
+        "background",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/background-images/761948886.jpg": {
+      "pages": [
+        "performance.html"
+      ],
+      "roles": [
+        "background"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/background-images/962089226.jpg": {
+      "pages": [
+        "index.html"
+      ],
+      "roles": [
+        "background"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/bronze-man-final_1.jpg": {
+      "pages": [
+        "ambivalent.html"
+      ],
+      "roles": [
+        "img",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/bronze_man_final_1.jpg": {
+      "pages": [
+        "ambivalent.html"
+      ],
+      "roles": [
+        "link",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/bubbles-2.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/burn-to-emerge_1_orig.jpg": {
+      "pages": [
+        "life-and-death.html"
+      ],
+      "roles": [
+        "img",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/burn_to_emerge.jpg": {
+      "pages": [
+        "life-and-death.html"
+      ],
+      "roles": [
+        "link",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/compassionate_restraint_final_5mb_1.jpg": {
+      "pages": [
+        "seated-three.html"
+      ],
+      "roles": [
+        "link",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/divergent-3-0_2_orig.jpg": {
+      "pages": [
+        "life-and-death.html"
+      ],
+      "roles": [
+        "img",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/divergent_3.0_2.jpg": {
+      "pages": [
+        "life-and-death.html"
+      ],
+      "roles": [
+        "link",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/editor/08-toilet-tapestry.jpeg": {
+      "pages": [
+        "toilet-tapestry.html"
+      ],
+      "roles": [
+        "img",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/editor/1478043343_1.png": {
+      "pages": [
+        "seated-three.html"
+      ],
+      "roles": [
+        "img",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/editor/1478043381_1.png": {
+      "pages": [
+        "seated-two.html"
+      ],
+      "roles": [
+        "img",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/editor/1481425559_1.png": {
+      "pages": [
+        "seated-one.html"
+      ],
+      "roles": [
+        "img",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/editor/illuminated-contours_1.jpg": {
+      "pages": [
+        "neon-form.html"
+      ],
+      "roles": [
+        "img",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/editor/rocket-2-0_1.jpeg": {
+      "pages": [
+        "as-we-reach.html"
+      ],
+      "roles": [
+        "img",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/fatigue-2.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/figure-drawing-2_1_orig.jpg": {
+      "pages": [
+        "figure-drawings.html"
+      ],
+      "roles": [
+        "img",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/figure_drawing_3.jpg": {
+      "pages": [
+        "figure-drawings.html"
+      ],
+      "roles": [
+        "link",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/gyrados-2.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/illuminated_contours_1.jpg": {
+      "pages": [
+        "neon-form.html"
+      ],
+      "roles": [
+        "link",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-0234_2_orig.jpg": {
+      "pages": [
+        "figure-drawings.html"
+      ],
+      "roles": [
+        "img",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20180825-171441.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20180825-171503.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20180825-171544.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20180825-171651.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20180825-171731.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20180825-171853.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20180825-171933.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20180825-171947.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20180825-172124.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20180825-172139.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20180825-172217.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20180825-172237.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20180825-172328.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20180914-132306.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20180914-132554.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20180914-132957.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20180914-133108.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20180915-175737.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20180915-180026.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20180915-180159.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20181217-184017-01-edited.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20181219-161420.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20181220-210128.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20181221-164319.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20181222-174628.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20181223-174002.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20181224-193251.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20181225-213418.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20181225-235057.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20181228-184501.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20181229-120108.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "other",
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20181230-112754.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img-20181231-115810.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/img_235.jpg": {
+      "pages": [
+        "figure-drawings.html"
+      ],
+      "roles": [
+        "link",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/porceline_throne_2_final_5mb_yellowed_1.jpg": {
+      "pages": [
+        "seated-two.html"
+      ],
+      "roles": [
+        "link",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/published/14-conflicted-torso-from-the-natural-to-the-artifice.jpeg": {
+      "pages": [
+        "installation.html"
+      ],
+      "roles": [
+        "img",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/published/1481425683_1.png": {
+      "pages": [
+        "waterbottles.html"
+      ],
+      "roles": [
+        "img",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/published/1481426516_1.png": {
+      "pages": [
+        "levity.html"
+      ],
+      "roles": [
+        "img",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/published/37779604-1473682322777560-4006646841499189248-o.jpg": {
+      "pages": [
+        "about.html"
+      ],
+      "roles": [
+        "img",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/reclined-man_1_orig.jpg": {
+      "pages": [
+        "figure-drawings.html"
+      ],
+      "roles": [
+        "img",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/reclined_man_1.jpg": {
+      "pages": [
+        "figure-drawings.html"
+      ],
+      "roles": [
+        "link",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/rick-2.jpg": {
+      "pages": [
+        "doodles.html"
+      ],
+      "roles": [
+        "slideshow"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/rocket_2.0_1.jpg": {
+      "pages": [
+        "as-we-reach.html"
+      ],
+      "roles": [
+        "link",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/standing-man_1_orig.jpg": {
+      "pages": [
+        "figure-drawings.html"
+      ],
+      "roles": [
+        "img",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/standing_man_1.jpg": {
+      "pages": [
+        "figure-drawings.html"
+      ],
+      "roles": [
+        "link",
+        "other"
+      ]
+    },
+    "/uploads/4/5/0/5/45055093/teracotta_waterbottles_1.jpg": {
+      "pages": [
+        "waterbottles.html"
+      ],
+      "roles": [
+        "link",
+        "other"
+      ]
+    }
+  },
+  "files": {
+    "10897052-760229604122839-1517227297709275464-n.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/10897052-760229604122839-1517227297709275464-n.jpg",
+      "bytes": 30417,
+      "sha256": "88bbd760e2fa7afbdabedf9a0d291492cc4cb54b43fc9ff65ed53769601ceb17",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/10897052-760229604122839-1517227297709275464-n.jpg"
+      ]
+    },
+    "10897052-760229604122839-1517227297709275464-n_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/10897052-760229604122839-1517227297709275464-n_orig.jpg",
+      "bytes": 134967,
+      "sha256": "cc90efb1e654b164537654cd3da3b9ae099fbc737ae14f4b695e197c21a40c06",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/10897052-760229604122839-1517227297709275464-n.jpg"
+      ]
+    },
+    "12049618-758846400927826-8319067347778387817-n.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/12049618-758846400927826-8319067347778387817-n.jpg",
+      "bytes": 32159,
+      "sha256": "b22b2848b9dad8c56b63e61ea11e33b1d779bd700bb7388597df4bdd63b92fc3",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/12049618-758846400927826-8319067347778387817-n.jpg"
+      ]
+    },
+    "12049618-758846400927826-8319067347778387817-n_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/12049618-758846400927826-8319067347778387817-n_orig.jpg",
+      "bytes": 186285,
+      "sha256": "740a3a98f8486173c28cd03b1f585b7cdfea8624b6702451ee553bf4d5518140",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/12049618-758846400927826-8319067347778387817-n.jpg"
+      ]
+    },
+    "12107930-757848021027664-2825866601171241366-n.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/12107930-757848021027664-2825866601171241366-n.jpg",
+      "bytes": 18340,
+      "sha256": "24e3a5ee84a3028a74560f2b96dd114e1fb0655dcee6717f99ba0066aa3ad39a",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/12107930-757848021027664-2825866601171241366-n.jpg"
+      ]
+    },
+    "12107930-757848021027664-2825866601171241366-n_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/12107930-757848021027664-2825866601171241366-n_orig.jpg",
+      "bytes": 88549,
+      "sha256": "fe1d068d99e5eb9fe25802dccbf5873233e1219a84172af28a31b253865c93d0",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/12107930-757848021027664-2825866601171241366-n.jpg"
+      ]
+    },
+    "an_idea_whose_time_has_come_1.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/an_idea_whose_time_has_come_1.jpg",
+      "bytes": 1416421,
+      "sha256": "2230fdcce44fd2fbb4f7990502d60d056928fd01a9c1adf79950b0a9c8b088dc",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/an_idea_whose_time_has_come_1.jpg"
+      ]
+    },
+    "angles_of_character_1.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/angles_of_character_1.jpg",
+      "bytes": 3005620,
+      "sha256": "ec3c7a44ae2d5a1c7d31b5ab940bd3b85511a7864ecb29d378f7446e7c9a616f",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/angles_of_character_1.jpg"
+      ]
+    },
+    "austin_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/austin_orig.jpg",
+      "bytes": 147479,
+      "sha256": "42f2e92148c7ca9726ce893543333ad56d0e64fb368655b62fcd1c5c8b7a8cdc",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/austin_orig.jpg"
+      ]
+    },
+    "background-images/1177299642.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/background-images/1177299642.jpg",
+      "bytes": 8568,
+      "sha256": "829768fa681ebc346fe2480d9c4bf473db1b4fcd15344be48889ab375642ba92",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/background-images/1177299642.jpg"
+      ]
+    },
+    "background-images/1304493009.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/background-images/1304493009.jpg",
+      "bytes": 46976,
+      "sha256": "2ac9956c4061b03b55398ba11b34f84254e9e6a785e384ef201ea7775c2ed6a9",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/background-images/1304493009.jpg"
+      ]
+    },
+    "background-images/1804594535.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/background-images/1804594535.jpg",
+      "bytes": 8568,
+      "sha256": "829768fa681ebc346fe2480d9c4bf473db1b4fcd15344be48889ab375642ba92",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/background-images/1804594535.jpg"
+      ]
+    },
+    "background-images/1925466721.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/background-images/1925466721.jpg",
+      "bytes": 83090,
+      "sha256": "20153f99f56c74755dc0b0ed76a471773ef05c2dd60b9a91751680b91099be4e",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/background-images/1925466721.jpg"
+      ]
+    },
+    "background-images/1971991878.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/background-images/1971991878.jpg",
+      "bytes": 816994,
+      "sha256": "fdc5482a3c2aac555c0b7b6997daf2c48e22adf4b1ecb3a40bd8d2e82551d9bc",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/background-images/1971991878.jpg"
+      ]
+    },
+    "background-images/23310715.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/background-images/23310715.jpg",
+      "bytes": 83390,
+      "sha256": "8b5b0b5c5c58dcb1ac6fbab273abb9342a2fae58e3e525ea630160f2494452b8",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/background-images/23310715.jpg"
+      ]
+    },
+    "background-images/240719816.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/background-images/240719816.jpg",
+      "bytes": 142049,
+      "sha256": "160056d0a57ed9b2c5e733ce149b59b6f20c31340fdfb2ca0b59ebe81dca6a2a",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/background-images/240719816.jpg"
+      ]
+    },
+    "background-images/330476909.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/background-images/330476909.jpg",
+      "bytes": 8568,
+      "sha256": "829768fa681ebc346fe2480d9c4bf473db1b4fcd15344be48889ab375642ba92",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/background-images/330476909.jpg"
+      ]
+    },
+    "background-images/553148164.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/background-images/553148164.jpg",
+      "bytes": 721241,
+      "sha256": "5996183171932ed9c295d84dca7ab9c92035edf073eabfb874800a929ce4138b",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/background-images/553148164.jpg"
+      ]
+    },
+    "background-images/557694717.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/background-images/557694717.jpg",
+      "bytes": 8568,
+      "sha256": "829768fa681ebc346fe2480d9c4bf473db1b4fcd15344be48889ab375642ba92",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/background-images/557694717.jpg"
+      ]
+    },
+    "background-images/630463233.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/background-images/630463233.jpg",
+      "bytes": 145300,
+      "sha256": "5005c56391ac5d3b9d67c400e30f8e48e94a98c289f152babb87f77108dc1010",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/background-images/630463233.jpg"
+      ]
+    },
+    "background-images/755453939.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/background-images/755453939.jpg",
+      "bytes": 8568,
+      "sha256": "829768fa681ebc346fe2480d9c4bf473db1b4fcd15344be48889ab375642ba92",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/background-images/755453939.jpg"
+      ]
+    },
+    "background-images/761948886.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/background-images/761948886.jpg",
+      "bytes": 81565,
+      "sha256": "d74c4e9be4a15ede65d92f83884463d9a812fbc0bb9982baf99febecbdaf97ad",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/background-images/761948886.jpg"
+      ]
+    },
+    "background-images/962089226.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/background-images/962089226.jpg",
+      "bytes": 262125,
+      "sha256": "58942d494e22b02f418729363f6b26d9cf39c0f271e9c730d33ec22a296983e6",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/background-images/962089226.jpg"
+      ]
+    },
+    "bronze-man-final_1.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/bronze-man-final_1.jpg",
+      "bytes": 198934,
+      "sha256": "8bfa3de5d31096675abd37db9747ba986b0227647c02947fc41ef2036f8d1522",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/bronze-man-final_1.jpg"
+      ]
+    },
+    "bronze-man-final_1_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/bronze-man-final_1_orig.jpg",
+      "bytes": 198934,
+      "sha256": "8bfa3de5d31096675abd37db9747ba986b0227647c02947fc41ef2036f8d1522",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/bronze-man-final_1.jpg"
+      ]
+    },
+    "bronze_man_final_1.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/bronze_man_final_1.jpg",
+      "bytes": 1012469,
+      "sha256": "f7d7bfad824e3deb62c844ae378fc6b2e49b3110a5e9d3e380db23a5e6bf2438",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/bronze-man-final_1.jpg",
+        "/uploads/4/5/0/5/45055093/bronze_man_final_1.jpg"
+      ]
+    },
+    "bubbles-2.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/bubbles-2.jpg",
+      "bytes": 18889,
+      "sha256": "58a7ab174222a17e3a7339f3764bab5e7996c92efbb69439352c556f0208ad44",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/bubbles-2.jpg"
+      ]
+    },
+    "bubbles-2_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/bubbles-2_orig.jpg",
+      "bytes": 94706,
+      "sha256": "8e663c57f46a9aefcaedd5a236306ccda0307f7e303c9071ef43120fdea47df2",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/bubbles-2.jpg"
+      ]
+    },
+    "burn-to-emerge_1_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/burn-to-emerge_1_orig.jpg",
+      "bytes": 252494,
+      "sha256": "90e3059741e912ea8fd70ba5db2597af032b4d4045ae0df375b4727d3e6bb086",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/burn-to-emerge_1_orig.jpg"
+      ]
+    },
+    "burn-to-emerge_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/burn-to-emerge_orig.jpg",
+      "bytes": 195132,
+      "sha256": "bfda4593adfaf8612af34cb9dd2ad4620fecf9293bd0368bffccc77a189a9452",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/burn_to_emerge.jpg"
+      ]
+    },
+    "burn_to_emerge.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/burn_to_emerge.jpg",
+      "bytes": 4516683,
+      "sha256": "08a0650e71790d367a2bf041c4f35e73f9324dd9a0c6556f0ab64bc299b0e4df",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/burn_to_emerge.jpg"
+      ]
+    },
+    "compassionate_restraint_final_5mb_1.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/compassionate_restraint_final_5mb_1.jpg",
+      "bytes": 4397488,
+      "sha256": "305b429eec528ce6fc0f8d091dd9878b2ff7e9017a5e0000386fcbc6d3f324c8",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/compassionate_restraint_final_5mb_1.jpg"
+      ]
+    },
+    "divergent-3-0_2_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/divergent-3-0_2_orig.jpg",
+      "bytes": 392643,
+      "sha256": "1c09fd88d75e3945d63b4f9c666daa6cf107a4d9e514692ab6c30955e75852be",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/divergent-3-0_2_orig.jpg"
+      ]
+    },
+    "divergent_3.0_2.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/divergent_3.0_2.jpg",
+      "bytes": 4198563,
+      "sha256": "05e88d2b53a2be70ef1266a36d1396701a031ac3d55b4d46ad89e210c5d7ba3e",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/divergent_3.0_2.jpg"
+      ]
+    },
+    "editor/08-toilet-tapestry.jpeg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/editor/08-toilet-tapestry.jpeg",
+      "bytes": 43716,
+      "sha256": "c055bb078f67fd8348c1a69255b1fd19430d13cd6ae926e8d0689a8289a70d48",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/editor/08-toilet-tapestry.jpeg"
+      ]
+    },
+    "editor/1478043343_1.png": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/editor/1478043343_1.png",
+      "bytes": 1104083,
+      "sha256": "cdf6b47cdd1a52321955e287ff542e8ec78844a29236cf99058e3825089794e9",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/editor/1478043343_1.png"
+      ]
+    },
+    "editor/1478043381_1.png": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/editor/1478043381_1.png",
+      "bytes": 1136334,
+      "sha256": "0c2c0a28cf330a01212ab8455fc96e467dd1050b17c1c5f8807b8bd3f0da528a",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/editor/1478043381_1.png"
+      ]
+    },
+    "editor/1481425559_1.png": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/editor/1481425559_1.png",
+      "bytes": 1061470,
+      "sha256": "1738ce15f53b9d5ef3dd87e246052bb9ef2b7efe8be18c9266b66da46188e643",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/editor/1481425559_1.png"
+      ]
+    },
+    "editor/illuminated-contours_1.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/editor/illuminated-contours_1.jpg",
+      "bytes": 69706,
+      "sha256": "2c9f64379dbe73a565593ca05a61cc9ba4729c84f78a41542425673651444f6d",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/editor/illuminated-contours_1.jpg"
+      ]
+    },
+    "editor/rocket-2-0_1.jpeg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/editor/rocket-2-0_1.jpeg",
+      "bytes": 130027,
+      "sha256": "6620de389ea14f86f8189490d8a4c263312c413b99ebb0c81a7b0f2e013d8142",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/editor/rocket-2-0_1.jpeg"
+      ]
+    },
+    "fatigue-2.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/fatigue-2.jpg",
+      "bytes": 48807,
+      "sha256": "21be9b59cee8ebfcf9fda60f52ade8e0a0408f7bc7d98bddae1e71548ee0d448",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/fatigue-2.jpg"
+      ]
+    },
+    "fatigue-2_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/fatigue-2_orig.jpg",
+      "bytes": 284717,
+      "sha256": "b003905317cd0a3004d6ee0c86700a2f235232c814b4efb0864962fd683afadf",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/fatigue-2.jpg"
+      ]
+    },
+    "figure-drawing-2_1_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/figure-drawing-2_1_orig.jpg",
+      "bytes": 83450,
+      "sha256": "a3a667d45e01e58c32ffbfbc47d9d984875b226e96f02c4a0aa988557a1549e7",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/figure-drawing-2_1_orig.jpg"
+      ]
+    },
+    "figure_drawing_3.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/figure_drawing_3.jpg",
+      "bytes": 1127141,
+      "sha256": "42a7d01705b633147054a582895623e502dcd149ce9a977e7e5cd239eceaa024",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/figure_drawing_3.jpg"
+      ]
+    },
+    "gyrados-2.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/gyrados-2.jpg",
+      "bytes": 42701,
+      "sha256": "5ee1719aabc67e7b4c6012cfc471c50e98b88b42540528bcbe236b9da2a4d857",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/gyrados-2.jpg"
+      ]
+    },
+    "gyrados-2_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/gyrados-2_orig.jpg",
+      "bytes": 229201,
+      "sha256": "98c064405ecf83b8e9ff88453af7e8fd261741c3277cc6d9d9ddf676b9c5a37a",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/gyrados-2.jpg"
+      ]
+    },
+    "illuminated_contours_1.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/illuminated_contours_1.jpg",
+      "bytes": 1244969,
+      "sha256": "169ade4095d21da32d6b284d59511ebd638359211f2455c53cd12f8e881cd80a",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/illuminated_contours_1.jpg"
+      ]
+    },
+    "img-0234_2_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-0234_2_orig.jpg",
+      "bytes": 159885,
+      "sha256": "b02372811b28b06ca5a4f7cd4b4b657be4b2c39c45571f3273db485084393179",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-0234_2_orig.jpg"
+      ]
+    },
+    "img-20180825-171441.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-171441.jpg",
+      "bytes": 42581,
+      "sha256": "8cf627db903178070fba52b2cad3d68938621e67d8eab2a581c4e922ea936a0e",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-171441.jpg"
+      ]
+    },
+    "img-20180825-171441_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-171441_orig.jpg",
+      "bytes": 246019,
+      "sha256": "8db94a3e22d336b9caacf18b7a9981c672fd578e1fa719abed165cdd21572513",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-171441.jpg"
+      ]
+    },
+    "img-20180825-171503.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-171503.jpg",
+      "bytes": 71628,
+      "sha256": "a60228cc6fa2fc8c86fb6a931dacb0950f0288932190de760005eb3eb56b4d8d",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-171503.jpg"
+      ]
+    },
+    "img-20180825-171503_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-171503_orig.jpg",
+      "bytes": 142932,
+      "sha256": "a8b34579c9e338947f317f06d2fe1919b77257ab7606cc17126e6edee9de8caa",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-171503.jpg"
+      ]
+    },
+    "img-20180825-171544.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-171544.jpg",
+      "bytes": 52001,
+      "sha256": "0628862b897c2f83ab548712fb2923410e1c4177798de253fd6b6b4c4ab23c7a",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-171544.jpg"
+      ]
+    },
+    "img-20180825-171544_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-171544_orig.jpg",
+      "bytes": 97807,
+      "sha256": "7d8d47265dd221519752333bda215c218ef33bc7068367413862f4cdb4c65e90",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-171544.jpg"
+      ]
+    },
+    "img-20180825-171651.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-171651.jpg",
+      "bytes": 49780,
+      "sha256": "dcf90531367c27a04d52da60ba23ef42a53b84fb941b4f8af9cec29dc002b24e",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-171651.jpg"
+      ]
+    },
+    "img-20180825-171651_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-171651_orig.jpg",
+      "bytes": 290322,
+      "sha256": "1e52922e666c64083183b280aa10875d022a1a40e4873449ca1110a0d8e7bc80",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-171651.jpg"
+      ]
+    },
+    "img-20180825-171731.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-171731.jpg",
+      "bytes": 63859,
+      "sha256": "f0562eddea80976ea2735657b2dfa95b87f171ca015e159d75872f3fddb9668e",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-171731.jpg"
+      ]
+    },
+    "img-20180825-171731_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-171731_orig.jpg",
+      "bytes": 125511,
+      "sha256": "657cf915123cafdaa2df8e1d0ad21c5ca14e348344aaaaabce34b53e878412d8",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-171731.jpg"
+      ]
+    },
+    "img-20180825-171853.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-171853.jpg",
+      "bytes": 48447,
+      "sha256": "461dbd8bee7ed3244ea99283cbbafb411a909bee007bf158ab5ec226f4151f37",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-171853.jpg"
+      ]
+    },
+    "img-20180825-171853_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-171853_orig.jpg",
+      "bytes": 93246,
+      "sha256": "eb9dfc2f091e92450a54cddb4e04773ba84c00e9df650f7240083195f741a11e",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-171853.jpg"
+      ]
+    },
+    "img-20180825-171933.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-171933.jpg",
+      "bytes": 54102,
+      "sha256": "29994aa77b779b7f51540827fbb6b5d6902b4243e5ce6224808b48a56b099876",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-171933.jpg"
+      ]
+    },
+    "img-20180825-171933_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-171933_orig.jpg",
+      "bytes": 118745,
+      "sha256": "bd6e19628a478b6bd4a2de3e1b2b01b050c793400ff33722a3269e98447524ad",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-171933.jpg"
+      ]
+    },
+    "img-20180825-171947.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-171947.jpg",
+      "bytes": 31890,
+      "sha256": "0984cf5755e4f96955aff2a9bb90d755e008074c332eb246071133f6717a9d80",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-171947.jpg"
+      ]
+    },
+    "img-20180825-171947_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-171947_orig.jpg",
+      "bytes": 213141,
+      "sha256": "b5c6ed71d5dca9892ae348aa869edfd12656cfa39962c482659364a6a4605ff9",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-171947.jpg"
+      ]
+    },
+    "img-20180825-172124.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-172124.jpg",
+      "bytes": 107571,
+      "sha256": "9beb002a5875d79914874ff2b07ab81906d64db8dacecffe6cc022e706e04723",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-172124.jpg"
+      ]
+    },
+    "img-20180825-172124_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-172124_orig.jpg",
+      "bytes": 227729,
+      "sha256": "a06c6edbb18bff26254d2f007b28c17210f51f9b6beeebe6a637ee669a4e4404",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-172124.jpg"
+      ]
+    },
+    "img-20180825-172139.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-172139.jpg",
+      "bytes": 97296,
+      "sha256": "421591b78e4ccf599367e4a6aadc124aec13df12002dec8c0acea8829b7134ab",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-172139.jpg"
+      ]
+    },
+    "img-20180825-172139_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-172139_orig.jpg",
+      "bytes": 203684,
+      "sha256": "0b66fe2aa45f96c190d1e79d50c84fe2700513dede80ad7881b37cabff937fd9",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-172139.jpg"
+      ]
+    },
+    "img-20180825-172217.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-172217.jpg",
+      "bytes": 45010,
+      "sha256": "518565a59fd8d6c9faed4e35c6a198bba1feea342133a7d0d7e679d016c40497",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-172217.jpg"
+      ]
+    },
+    "img-20180825-172217_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-172217_orig.jpg",
+      "bytes": 89959,
+      "sha256": "54b2d3d87a3cd4047f6377622a844e73bcf44b32f5a9fa4b7884c921aa443ac3",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-172217.jpg"
+      ]
+    },
+    "img-20180825-172237.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-172237.jpg",
+      "bytes": 49996,
+      "sha256": "3034f4be1d571e4cd00a61ba51b1156d7ffe4078127fe50bfd2e3e2244cd710c",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-172237.jpg"
+      ]
+    },
+    "img-20180825-172237_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-172237_orig.jpg",
+      "bytes": 101550,
+      "sha256": "daf7748446b0ad1b50ac69c0d600a8704e3428ff379d5149f0513b0bec501ae1",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-172237.jpg"
+      ]
+    },
+    "img-20180825-172328.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-172328.jpg",
+      "bytes": 50180,
+      "sha256": "fac70522156b3302034bc5d89886a504a4a6af6550575cd69376f99e52efb681",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-172328.jpg"
+      ]
+    },
+    "img-20180825-172328_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180825-172328_orig.jpg",
+      "bytes": 94634,
+      "sha256": "ebd8bcf2400c29dc1e08b26f7d257c36130d1d7664d20186326108accababe15",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180825-172328.jpg"
+      ]
+    },
+    "img-20180914-132306.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180914-132306.jpg",
+      "bytes": 56535,
+      "sha256": "59b1e9b23a1ece06266e942f3d28743f7bf2726eacc9438f562e70d10cf2d72d",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180914-132306.jpg"
+      ]
+    },
+    "img-20180914-132306_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180914-132306_orig.jpg",
+      "bytes": 113734,
+      "sha256": "dd98e12bac62996e1033683478230dbfc605dadf6b64d9f7ca9eef0ae0cb92d5",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180914-132306.jpg"
+      ]
+    },
+    "img-20180914-132554.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180914-132554.jpg",
+      "bytes": 57800,
+      "sha256": "31b54a6cf9f8e623d6f4b647f2057697d79352c608d17fbf8562a04719f9fbc4",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180914-132554.jpg"
+      ]
+    },
+    "img-20180914-132554_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180914-132554_orig.jpg",
+      "bytes": 120986,
+      "sha256": "2f818c767789238d21a332fa7e7e85d8e1ca8295efe2b0960cbe52ccc3d239b6",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180914-132554.jpg"
+      ]
+    },
+    "img-20180914-132957.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180914-132957.jpg",
+      "bytes": 66524,
+      "sha256": "d4e9f2c896db8ffc58f1ba9461c4989cfbae3e4d3bb76f60d0f040a7ae132fa7",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180914-132957.jpg"
+      ]
+    },
+    "img-20180914-132957_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180914-132957_orig.jpg",
+      "bytes": 123225,
+      "sha256": "5456b5f766f4bb978bddb7f8b79118381277656293a22b6d03b3c36a3479f0dd",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180914-132957.jpg"
+      ]
+    },
+    "img-20180914-133108.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180914-133108.jpg",
+      "bytes": 35085,
+      "sha256": "3be56db8b1bca483113c7b794fbc2cfea693ce8ad2dc32913e81141b1bda7dd0",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180914-133108.jpg"
+      ]
+    },
+    "img-20180914-133108_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180914-133108_orig.jpg",
+      "bytes": 192286,
+      "sha256": "7152727025350d61a2d3b964c1f0352ba3bbd144a86a95a5a8bf86050d311668",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180914-133108.jpg"
+      ]
+    },
+    "img-20180915-175737.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180915-175737.jpg",
+      "bytes": 21031,
+      "sha256": "976a8395c478db9e9fb3d8c35f3b5864729c21cc34a14c7284bbe2d60f7239f4",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180915-175737.jpg"
+      ]
+    },
+    "img-20180915-175737_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180915-175737_orig.jpg",
+      "bytes": 136862,
+      "sha256": "4d2e8e67fb090db4349884b4d095ce10018e467a5250deebfe9e741c249a372b",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180915-175737.jpg"
+      ]
+    },
+    "img-20180915-180026.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180915-180026.jpg",
+      "bytes": 62414,
+      "sha256": "d3d125d15467da19dafba15fddb9b690078b91d5eeb5e7db2133b79a0b1e9f43",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180915-180026.jpg"
+      ]
+    },
+    "img-20180915-180026_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180915-180026_orig.jpg",
+      "bytes": 123202,
+      "sha256": "2de0758d16fc30abe38dd7fbc8d9eea6208c9fcccadec668238349c963c347e3",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180915-180026.jpg"
+      ]
+    },
+    "img-20180915-180159.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180915-180159.jpg",
+      "bytes": 47474,
+      "sha256": "08fdb0f982be3034e58fa810295fb4a7f64dc493566584c985e918f91fa8d1d2",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180915-180159.jpg"
+      ]
+    },
+    "img-20180915-180159_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20180915-180159_orig.jpg",
+      "bytes": 116965,
+      "sha256": "addb4bba69e90acc747bcdab3e4da6cc9ee4cad9952c9228b1b95adda34f1cbe",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20180915-180159.jpg"
+      ]
+    },
+    "img-20181217-184017-01-edited.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181217-184017-01-edited.jpg",
+      "bytes": 165199,
+      "sha256": "c68ab16424c9fa956b0f61c95038706dfcd5c4e28bddd8edfd512532731cce59",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181217-184017-01-edited.jpg"
+      ]
+    },
+    "img-20181217-184017-01-edited_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181217-184017-01-edited_orig.jpg",
+      "bytes": 165199,
+      "sha256": "c68ab16424c9fa956b0f61c95038706dfcd5c4e28bddd8edfd512532731cce59",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181217-184017-01-edited.jpg"
+      ]
+    },
+    "img-20181219-161420.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181219-161420.jpg",
+      "bytes": 112967,
+      "sha256": "b1cd93d56d6e77a460f5cd628313b28f2d9df95968afc6dc516a1d30270439f1",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181219-161420.jpg"
+      ]
+    },
+    "img-20181219-161420_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181219-161420_orig.jpg",
+      "bytes": 202082,
+      "sha256": "3267677cb753819f3fcdf47b0268d5e1c217e1b6a779dec7e62157e1aac1cf8d",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181219-161420.jpg"
+      ]
+    },
+    "img-20181220-210128.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181220-210128.jpg",
+      "bytes": 129408,
+      "sha256": "970446a1af612feed5c2f5ce5bbcd52aa6d062e1e37e7d2b80c33a4b1cd60393",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181220-210128.jpg"
+      ]
+    },
+    "img-20181220-210128_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181220-210128_orig.jpg",
+      "bytes": 129408,
+      "sha256": "970446a1af612feed5c2f5ce5bbcd52aa6d062e1e37e7d2b80c33a4b1cd60393",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181220-210128.jpg"
+      ]
+    },
+    "img-20181221-164319.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181221-164319.jpg",
+      "bytes": 52546,
+      "sha256": "95ce7ae0fdd29cce63c0d61e365723d0d1549552ac1f4e777518d75f522284f2",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181221-164319.jpg"
+      ]
+    },
+    "img-20181221-164319_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181221-164319_orig.jpg",
+      "bytes": 52546,
+      "sha256": "95ce7ae0fdd29cce63c0d61e365723d0d1549552ac1f4e777518d75f522284f2",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181221-164319.jpg"
+      ]
+    },
+    "img-20181222-174628.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181222-174628.jpg",
+      "bytes": 140048,
+      "sha256": "af4adff091cf81d8c84cc1a983c67ba6cdf1c4ea5782eebb35fd849436f27d51",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181222-174628.jpg"
+      ]
+    },
+    "img-20181222-174628_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181222-174628_orig.jpg",
+      "bytes": 256558,
+      "sha256": "47838902216499fd04d593e43f30738568f6fc5286ce483ad16317ddbc1f5ced",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181222-174628.jpg"
+      ]
+    },
+    "img-20181223-174002.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181223-174002.jpg",
+      "bytes": 75689,
+      "sha256": "0786d5cbe7da7ef5ff9ee333682ce27bb92070ab2de565449ff35ec6186edea7",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181223-174002.jpg"
+      ]
+    },
+    "img-20181223-174002_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181223-174002_orig.jpg",
+      "bytes": 75689,
+      "sha256": "0786d5cbe7da7ef5ff9ee333682ce27bb92070ab2de565449ff35ec6186edea7",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181223-174002.jpg"
+      ]
+    },
+    "img-20181224-193251.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181224-193251.jpg",
+      "bytes": 77894,
+      "sha256": "75196f19e0df07fb7173c35e3a4784afd3a11ed1ea0412582dde0a70a7b339dc",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181224-193251.jpg"
+      ]
+    },
+    "img-20181224-193251_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181224-193251_orig.jpg",
+      "bytes": 77894,
+      "sha256": "75196f19e0df07fb7173c35e3a4784afd3a11ed1ea0412582dde0a70a7b339dc",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181224-193251.jpg"
+      ]
+    },
+    "img-20181225-213418.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181225-213418.jpg",
+      "bytes": 95054,
+      "sha256": "0fb7285ad8923fe37e6f8562ac088ca34db7d78f35ceab5777fede80ae591bcd",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181225-213418.jpg"
+      ]
+    },
+    "img-20181225-213418_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181225-213418_orig.jpg",
+      "bytes": 157965,
+      "sha256": "e867a7f15dad3166c9cdf46254a5eae149052c73fb5b5003720c4ad18ebe5b67",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181225-213418.jpg"
+      ]
+    },
+    "img-20181225-235057.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181225-235057.jpg",
+      "bytes": 127018,
+      "sha256": "c4a12c07dc337a48bf6e4b8639f442fa1b4b01e0dc83618533d9ef74b4a969bc",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181225-235057.jpg"
+      ]
+    },
+    "img-20181225-235057_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181225-235057_orig.jpg",
+      "bytes": 142564,
+      "sha256": "a1374308352737b05509b18e6241aa006aff1c773aae350ef5546c49081ad6ba",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181225-235057.jpg"
+      ]
+    },
+    "img-20181228-184501.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181228-184501.jpg",
+      "bytes": 152748,
+      "sha256": "51da0e1486e7a4b999b570ee3d7e3acaf7ae40b8610207f184ef4d94a9fdbc1c",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181228-184501.jpg"
+      ]
+    },
+    "img-20181228-184501_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181228-184501_orig.jpg",
+      "bytes": 235896,
+      "sha256": "ae55d5605d347004aaabe1b439c16dba0415f2c2cfcf194a3e54ad2efe532741",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181228-184501.jpg"
+      ]
+    },
+    "img-20181229-120108.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181229-120108.jpg",
+      "bytes": 159913,
+      "sha256": "fc2b24c13d219082eac2296509ae49d20516f3bfba8f8e55876b9389a7fa536b",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181229-120108.jpg"
+      ]
+    },
+    "img-20181229-120108_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181229-120108_orig.jpg",
+      "bytes": 241314,
+      "sha256": "320eb69ed59d10f67db6187f03aad39055138e7d2dee9abf2ea536fc58a1d6c6",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181229-120108.jpg"
+      ]
+    },
+    "img-20181230-112754.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181230-112754.jpg",
+      "bytes": 154847,
+      "sha256": "96e92b0e0e839fb983868baaf8b2b787ab608c287b9ca8b4a7273fac183364b4",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181230-112754.jpg"
+      ]
+    },
+    "img-20181230-112754_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181230-112754_orig.jpg",
+      "bytes": 154847,
+      "sha256": "96e92b0e0e839fb983868baaf8b2b787ab608c287b9ca8b4a7273fac183364b4",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181230-112754.jpg"
+      ]
+    },
+    "img-20181231-115810.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181231-115810.jpg",
+      "bytes": 93396,
+      "sha256": "4b1349b9d87f87059bda58a835ffd3676af5953c3bf91c19d8b3e9835d6410db",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181231-115810.jpg"
+      ]
+    },
+    "img-20181231-115810_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img-20181231-115810_orig.jpg",
+      "bytes": 93396,
+      "sha256": "4b1349b9d87f87059bda58a835ffd3676af5953c3bf91c19d8b3e9835d6410db",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img-20181231-115810.jpg"
+      ]
+    },
+    "img_235.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/img_235.jpg",
+      "bytes": 1833315,
+      "sha256": "b0f6383da33db7527cd8372e94d25cc0ae6144eb568cab37cc828b3007e3e149",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/img_235.jpg"
+      ]
+    },
+    "porceline_throne_2_final_5mb_yellowed_1.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/porceline_throne_2_final_5mb_yellowed_1.jpg",
+      "bytes": 4032413,
+      "sha256": "17c2604b5dea292fec084c35f0fd5f8571bf3959d6e0dd2e81a66df98a599e78",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/porceline_throne_2_final_5mb_yellowed_1.jpg"
+      ]
+    },
+    "published/14-conflicted-torso-from-the-natural-to-the-artifice.jpeg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/published/14-conflicted-torso-from-the-natural-to-the-artifice.jpeg",
+      "bytes": 43690,
+      "sha256": "6ca2737e76c936ef9989b4fbba2983070ed7a34a872c2db84a5eaed29b9fc483",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/published/14-conflicted-torso-from-the-natural-to-the-artifice.jpeg"
+      ]
+    },
+    "published/1481425683_1.png": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/published/1481425683_1.png",
+      "bytes": 814111,
+      "sha256": "bb2b66e1d98a5d79bb42478d7f7303f19fb29ce40bff47b4112b691921cb8bc6",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/published/1481425683_1.png"
+      ]
+    },
+    "published/1481426516_1.png": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/published/1481426516_1.png",
+      "bytes": 477610,
+      "sha256": "d6f777a86058ded0b721f776f6fe114ac71f3d599778f3b96a64ef651fc90895",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/published/1481426516_1.png"
+      ]
+    },
+    "published/37779604-1473682322777560-4006646841499189248-o.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/published/37779604-1473682322777560-4006646841499189248-o.jpg",
+      "bytes": 58982,
+      "sha256": "d0932f2f204f3d765a19c39840c5948ae583979f120b15751b1fe1c31c47e534",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/published/37779604-1473682322777560-4006646841499189248-o.jpg"
+      ]
+    },
+    "reclined-man_1_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/reclined-man_1_orig.jpg",
+      "bytes": 185746,
+      "sha256": "9f2073049b1504e06015be313fbee5a948b89c32850069a871bdd91cfc4b4e4f",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/reclined-man_1_orig.jpg"
+      ]
+    },
+    "reclined_man_1.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/reclined_man_1.jpg",
+      "bytes": 184345,
+      "sha256": "83bc65ed5fb14af95b070bb5b126d7ce0eafdf6500a518805c4a103006c4ed10",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/reclined-man_1_orig.jpg",
+        "/uploads/4/5/0/5/45055093/reclined_man_1.jpg"
+      ]
+    },
+    "rick-2.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/rick-2.jpg",
+      "bytes": 27444,
+      "sha256": "5d429a88e324fbb2f23f822614c08ff549dbc3efb1bf46d9d69be2c94a4b4ce1",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/rick-2.jpg"
+      ]
+    },
+    "rick-2_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/rick-2_orig.jpg",
+      "bytes": 135107,
+      "sha256": "b5543fd8b6528bafdd70620b34a528705b5f872c44b010f30d371d2956dc0b66",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/rick-2.jpg"
+      ]
+    },
+    "rocket_2.0_1.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/rocket_2.0_1.jpg",
+      "bytes": 4023084,
+      "sha256": "3d88665012e162fd86deeda0fb47e1e3d9942be97d21a999ec4bc33f01a5457d",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/rocket_2.0_1.jpg"
+      ]
+    },
+    "standing-man_1_orig.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/standing-man_1_orig.jpg",
+      "bytes": 82991,
+      "sha256": "9e6663621c28da430d21d897de425e403011e214abd42797e0727d2a6a7af24b",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/standing-man_1_orig.jpg"
+      ]
+    },
+    "standing_man_1.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/standing_man_1.jpg",
+      "bytes": 1143535,
+      "sha256": "72e4c4f69bb014ec732d01b7195d23e9d2a44dd80d0b63356db73e3626d1b7fe",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/standing-man_1_orig.jpg",
+        "/uploads/4/5/0/5/45055093/standing_man_1.jpg"
+      ]
+    },
+    "teracotta_waterbottles_1.jpg": {
+      "source": "https://austincai.weebly.com/uploads/4/5/0/5/45055093/teracotta_waterbottles_1.jpg",
+      "bytes": 5021127,
+      "sha256": "aec69fd9e3aacc3e83838da8085c5a8b343eee5088f8494e2294f742c7bb7505",
+      "derived_from": [
+        "/uploads/4/5/0/5/45055093/teracotta_waterbottles_1.jpg"
+      ]
+    }
+  }
+}

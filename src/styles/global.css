@@ -1,0 +1,245 @@
+/* Deliberately plain baseline. The Weebly theme is not reproduced here — this
+   just keeps the content legible until the real styling lands. */
+
+:root {
+  --ink: #f2f2f2;
+  --ink-dim: #b9b9b9;
+  --ground: #111;
+  --accent: #f2f2f2;
+  --measure: 60rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--ground);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  font: 16px/1.6 "Helvetica Neue", Helvetica, Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+/* The page-level photo Weebly fixed behind every page, dimmed so text reads. */
+.page-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-color: var(--ground);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.page-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+a {
+  color: var(--accent);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Header ------------------------------------------------------------------ */
+
+.site-header {
+  padding: 1.5rem 1.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.site-header-inner {
+  max-width: var(--measure);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  align-items: baseline;
+}
+
+.site-title {
+  margin: 0;
+  font-size: 1.35rem;
+  letter-spacing: 0.02em;
+}
+
+.site-title a {
+  text-decoration: none;
+}
+
+/* Weebly used hover dropdowns. Here the whole tree is laid out flat: top-level
+   items across a row, each with its own children stacked underneath it. */
+.site-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site-nav > ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.75rem;
+  align-items: start;
+}
+
+.site-nav li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.site-nav ul ul {
+  padding-left: 0.75rem;
+  border-left: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.site-nav a {
+  color: var(--ink-dim);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+  color: var(--ink);
+}
+
+/* Content ----------------------------------------------------------------- */
+
+main {
+  flex: 1;
+  width: 100%;
+}
+
+.banner {
+  min-height: 260px;
+  display: grid;
+  place-items: center;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  text-align: center;
+}
+
+.banner h1 {
+  margin: 0;
+  padding: 1rem;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.7);
+}
+
+.section {
+  padding: 3rem 1.25rem;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* Sections that carry their own photo need their own scrim. */
+.section--bg {
+  background-color: var(--ground);
+  box-shadow: inset 0 0 0 100vmax rgba(0, 0, 0, 0.4);
+  min-height: 400px;
+  display: grid;
+  align-content: center;
+}
+
+.section-inner {
+  max-width: var(--measure);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center;
+  text-align: center;
+}
+
+.section-title {
+  margin: 0;
+  font-size: clamp(1.75rem, 5vw, 2.75rem);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.7);
+}
+
+.prose {
+  max-width: 44rem;
+  text-align: left;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.55rem 1.5rem;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 0.9rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.button:hover {
+  background: var(--accent);
+  color: var(--ground);
+}
+
+.socials {
+  display: flex;
+  gap: 1rem;
+}
+
+.artwork figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  color: var(--ink-dim);
+}
+
+.video {
+  width: 100%;
+  max-width: 44rem;
+  aspect-ratio: 16 / 9;
+}
+
+.video iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.gallery {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 0.75rem;
+}
+
+.gallery img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+/* Footer ------------------------------------------------------------------ */
+
+.site-footer {
+  padding: 2rem 1.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(0, 0, 0, 0.45);
+  font-size: 0.8rem;
+  color: var(--ink-dim);
+  text-align: center;
+}

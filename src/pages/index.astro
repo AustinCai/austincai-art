@@ -1,0 +1,8 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { pages } from "../data/pages";
+
+const home = pages.find((page) => page.slug === "")!;
+---
+
+<Layout page={home} />
