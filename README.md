@@ -13,7 +13,11 @@ JavaScript (or with reduced motion) every print is simply visible.
 
 ```
 archive/weebly/       raw Weebly HTML, exactly as served (provenance)
-public/images/        every image variant Weebly had, byte-for-byte
+public/images/        every image variant Weebly had, byte-for-byte —
+                      except the two portrait photos of Austin (About,
+                      Taiko), removed on purpose; recover from git
+                      history if ever wanted, and don't re-add via
+                      harvest.py
 public/manifest.json  what came from where: source URL, sha256, size
 src/data/works.ts     the catalogue — source of truth, edit by hand
 src/layouts/          Shell.astro: head, header, footer, develop-on-scroll

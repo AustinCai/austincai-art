@@ -1,18 +1,11 @@
 ---
-import Print from "../components/Print.astro";
 import Shell from "../layouts/Shell.astro";
-
-const portrait = {
-  src: "published/37779604-1473682322777560-4006646841499189248-o.jpg",
-  alt: "Austin sitting on a coastal hillside in a Stanford hoodie",
-};
 ---
 
 <Shell
   title="About · Austin Cai"
   path="/about.html"
   description="School can be stressful. Working can be a lot. When the weight of the world shows up, the art comes out."
-  ogImage={`/images/${portrait.src}`}
   current="about"
 >
   <article class="work">
@@ -20,10 +13,6 @@ const portrait = {
       <p class="eyebrow">About</p>
       <h1>Hi, I’m Austin</h1>
     </header>
-
-    <div class="plates">
-      <Print image={portrait} eager />
-    </div>
 
     <div class="prose">
       <p>

@@ -258,12 +258,7 @@ export const works: Work[] = [
     title: "Taiko",
     medium: "Stanford Taiko",
     group: "Performance",
-    images: [
-      {
-        src: "austin_orig.jpg",
-        alt: "Austin in taiko performance dress, smiling in front of green reeds",
-      },
-    ],
+    images: [],
     note:
       "Look for this one. That's me. Feel free to admire my friends, too. They're pretty cool. <br><br>Can't get enough? Me neither. Check out our website at <a href=\"http://taiko.stanford.edu\">taiko.stanford.edu</a>. Feel free to follow us on Facebook at <a href=\"https://www.facebook.com/StanfordTaiko/\">www.facebook.com/StanfordTaiko/</a>.",
     videos: ["2AFY4mOntMA", "1ly9Mrm1xlw", "vkAZjAr40PA"],
