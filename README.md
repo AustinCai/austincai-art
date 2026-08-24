@@ -3,10 +3,11 @@
 Austin's Art, migrated off Weebly. Astro, built to static HTML, deployed to
 GitHub Pages at [austincai.com](https://austincai.com).
 
-The styling here is deliberately plain — the point of this pass was to get the
-content and every original image off Weebly intact, not to reproduce the Weebly
-theme. Restyle by editing `src/layouts/Layout.astro`, `src/components/`, and
-`src/styles/global.css`; the content model underneath stays as it is.
+The design is "the Darkroom": one committed dark theme where each work is a
+white-matted print on a near-black wall, and prints develop out of the dark —
+on hover from the home-page index, on scroll inside a work's page. Type is
+Schibsted Grotesk + Space Mono; the accent is safelight red. Without
+JavaScript (or with reduced motion) every print is simply visible.
 
 ## Layout
 
@@ -14,12 +15,19 @@ theme. Restyle by editing `src/layouts/Layout.astro`, `src/components/`, and
 archive/weebly/       raw Weebly HTML, exactly as served (provenance)
 public/images/        every image variant Weebly had, byte-for-byte
 public/manifest.json  what came from where: source URL, sha256, size
-src/data/pages.ts     the content model — source of truth, edit by hand
-src/layouts/          page shell: header, nav, backgrounds, footer
-src/components/       Blocks.astro renders one content block per type
+src/data/works.ts     the catalogue — source of truth, edit by hand
+src/layouts/          Shell.astro: head, header, footer, develop-on-scroll
+src/components/       Print.astro (one matted print), Redirect.astro
+src/pages/            index (the index + easel), [slug] (work pages),
+                      about, no, plus one stub per legacy redirect
 scripts/harvest.py    re-downloads the archive from Weebly (stdlib only)
-scripts/extract_content.py   one-time: archive/ -> src/data/pages.ts
+scripts/extract_content.py   one-time: archive/ -> the retired pages.ts model
 ```
+
+The catalogue in `src/data/works.ts` groups works the way the old nav did
+(Installation / Illustration / Doodles / Performance); a work owns all of its
+images (Seated Series holds all three Seated installations), its YouTube ids,
+and any prose. Numbers on the site are derived from array order.
 
 ## Develop
 
@@ -34,9 +42,14 @@ npm run check    # typecheck
 ## URLs
 
 `astro.config.mjs` sets `build.format: "file"`, so pages are emitted as
-`/about.html`, `/seated-one.html`, and so on — the exact URLs Weebly published.
-Any existing link or bookmark keeps working. Renaming a slug in
-`src/data/pages.ts` changes its URL, so don't, unless you want to break those.
+`/about.html`, `/seated-series.html`, and so on — the exact URLs Weebly
+published. Any existing link or bookmark keeps working. Renaming a slug in
+`src/data/works.ts` changes its URL, so don't, unless you want to break those.
+
+Five old URLs no longer have their own page and are emitted as meta-refresh
+redirects instead: `/seated-one.html`, `/seated-two.html`, `/seated-three.html`
+land on their anchor inside `/seated-series.html`; `/installation.html` and
+`/illustration.html` land on the matching group on the home index.
 
 `/no.html` is unlinked from the nav on purpose; About's "LinkedIn" icon points
 at it. It was a joke on the original site and it still is.

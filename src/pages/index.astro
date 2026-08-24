@@ -1,8 +1,117 @@
 ---
-import Layout from "../layouts/Layout.astro";
-import { pages } from "../data/pages";
+import Shell from "../layouts/Shell.astro";
+import { imageUrl, num, works } from "../data/works";
 
-const home = pages.find((page) => page.slug === "")!;
+const groups = [...new Set(works.map((work) => work.group))];
+
+// what the easel shows per row, serialized into the inline script below
+const easel = works.map((work, i) => {
+  const cover = work.cover ?? work.images[0]?.src;
+  return {
+    cover: cover ? imageUrl(cover) : null,
+    alt: work.images[0]?.alt ?? "",
+    plate: `NO. ${num(i)} — ${work.title.toUpperCase()} · ${work.medium}`,
+  };
+});
 ---
 
-<Layout page={home} />
+<Shell
+  title="Austin Cai · Art"
+  path="/"
+  description="The art of Austin Cai — installation, illustration, doodles, and taiko performance."
+  ogImage={imageUrl(works[0].images[0].src)}
+  current="index"
+  hideName
+>
+  <header class="mast">
+    <h1>Austin&nbsp;Cai</h1>
+    <pre>{`ART, AFTER HOURS\n${works.length} WORKS\nAUSTINCAI.COM`}</pre>
+  </header>
+
+  <div class="index-body">
+    <div class="catalogue">
+      {
+        groups.map((group) => (
+          <section class="group" id={group.toLowerCase()}>
+            <h2 class="group-hd">{group}</h2>
+            <div class="rows">
+              {works.map(
+                (work, i) =>
+                  work.group === group && (
+                    <a class="idx-row" href={`/${work.slug}.html`} data-i={i}>
+                      <span class="no">{num(i)}</span>
+                      <span class="ttl">{work.title}</span>
+                      <span class="med">{work.medium}</span>
+                    </a>
+                  ),
+              )}
+            </div>
+          </section>
+        ))
+      }
+    </div>
+
+    <aside class="easel" aria-hidden="true">
+      <div class="print" id="easel-print">
+        <img id="easel-img" alt="" />
+        <div class="easel-video" id="easel-video">FILM — PLAY IT INSIDE</div>
+      </div>
+      <p class="placard" id="easel-plate"></p>
+      <p class="hint">Hover to develop · click to walk in</p>
+    </aside>
+  </div>
+
+  <script define:vars={{ easel }}>
+    const rows = [...document.querySelectorAll(".idx-row")];
+    const printBox = document.getElementById("easel-print");
+    const img = document.getElementById("easel-img");
+    const video = document.getElementById("easel-video");
+    const plate = document.getElementById("easel-plate");
+    let current = -1;
+
+    const reveal = () => {
+      printBox.classList.remove("devgo");
+      void printBox.offsetWidth;
+      printBox.classList.add("devgo");
+    };
+    img.addEventListener("load", reveal);
+
+    function set(i) {
+      if (i === current) return;
+      current = i;
+      rows.forEach((row) => row.classList.toggle("hot", Number(row.dataset.i) === i));
+      const d = easel[i];
+      plate.textContent = d.plate;
+      img.style.display = d.cover ? "" : "none";
+      video.style.display = d.cover ? "none" : "flex";
+      if (d.cover) {
+        img.alt = d.alt;
+        img.src = d.cover;
+      } else {
+        reveal();
+      }
+    }
+
+    rows.forEach((row) => {
+      const i = Number(row.dataset.i);
+      row.addEventListener("mouseenter", () => set(i));
+      row.addEventListener("focus", () => set(i));
+    });
+    set(0);
+
+    // warm the covers one at a time once the page is idle, so every hover
+    // develops instantly instead of waiting on the network
+    addEventListener("load", () => {
+      let i = 0;
+      const warm = () => {
+        if (i >= easel.length) return;
+        const cover = easel[i++].cover;
+        if (!cover) return warm();
+        const im = new Image();
+        im.onload = im.onerror = warm;
+        im.src = cover;
+      };
+      warm();
+    });
+  </script>
+</Shell>

@@ -1,0 +1,83 @@
+---
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  /** canonical path, e.g. "/seated-series.html" */
+  path: string;
+  description?: string;
+  /** absolute-from-root image path for social cards */
+  ogImage?: string;
+  current?: "index" | "about";
+  /** the home page carries the name in its own masthead */
+  hideName?: boolean;
+}
+
+const { title, path, description, ogImage, current, hideName } = Astro.props;
+
+// The whole identity in one favicon: a safelight in the dark.
+const favicon =
+  "data:image/svg+xml," +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#131210"/><circle cx="32" cy="32" r="13" fill="#E24429"/></svg>',
+  );
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <link rel="canonical" href={new URL(path, Astro.site)} />
+    <link rel="icon" href={favicon} />
+    {description && <meta name="description" content={description} />}
+    <meta property="og:title" content={title} />
+    {ogImage && <meta property="og:image" content={new URL(ogImage, Astro.site)} />}
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;900&family=Space+Mono:wght@400;700&display=swap"
+    />
+    <script is:inline>
+      // Prints develop out of the dark as they enter the viewport. The hiding
+      // filter is gated on .anim, added here, so without JavaScript (or with
+      // reduced motion) every print is simply visible.
+      (() => {
+        if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        document.documentElement.classList.add("anim");
+        addEventListener("DOMContentLoaded", () => {
+          const io = new IntersectionObserver(
+            (entries) => {
+              for (const entry of entries)
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("devgo");
+                  io.unobserve(entry.target);
+                }
+            },
+            { threshold: 0.15, rootMargin: "0px 0px -6% 0px" },
+          );
+          document.querySelectorAll(".dev").forEach((el) => io.observe(el));
+        });
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="bar">
+      {hideName ? <span /> : <a class="name" href="/">AUSTIN&nbsp;CAI</a>}
+      <nav aria-label="Main">
+        <a href="/" aria-current={current === "index" ? "page" : undefined}>Index</a>
+        <a href="/about.html" aria-current={current === "about" ? "page" : undefined}>About</a>
+      </nav>
+    </header>
+
+    <main><slot /></main>
+
+    <footer class="foot">
+      <span>AUSTIN CAI</span>
+      <span>lights off — the work stays up</span>
+      <span>austincai.com</span>
+    </footer>
+  </body>
+</html>

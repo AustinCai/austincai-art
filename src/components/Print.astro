@@ -1,0 +1,33 @@
+---
+import { imageUrl, type Img } from "../data/works";
+
+interface Props {
+  image: Img;
+  eager?: boolean;
+}
+
+const { image, eager } = Astro.props;
+---
+
+<figure class="print-fig" id={image.id}>
+  <div class="print dev">
+    {
+      image.full ? (
+        <a href={imageUrl(image.full)} title="Open full resolution">
+          <img src={imageUrl(image.src)} alt={image.alt} loading={eager ? "eager" : "lazy"} />
+        </a>
+      ) : (
+        <img src={imageUrl(image.src)} alt={image.alt} loading={eager ? "eager" : "lazy"} />
+      )
+    }
+  </div>
+  {
+    (image.caption || image.full) && (
+      <figcaption class="placard">
+        {image.caption}
+        {image.caption && image.full && " · "}
+        {image.full && <a href={imageUrl(image.full)}>full&nbsp;resolution&nbsp;↗</a>}
+      </figcaption>
+    )
+  }
+</figure>

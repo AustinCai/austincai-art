@@ -1,0 +1,47 @@
+---
+import Print from "../components/Print.astro";
+import Shell from "../layouts/Shell.astro";
+
+const portrait = {
+  src: "published/37779604-1473682322777560-4006646841499189248-o.jpg",
+  alt: "Austin sitting on a coastal hillside in a Stanford hoodie",
+};
+---
+
+<Shell
+  title="About · Austin Cai"
+  path="/about.html"
+  description="School can be stressful. Working can be a lot. When the weight of the world shows up, the art comes out."
+  ogImage={`/images/${portrait.src}`}
+  current="about"
+>
+  <article class="work">
+    <header class="work-head">
+      <p class="eyebrow">About</p>
+      <h1>Hi, I’m Austin</h1>
+    </header>
+
+    <div class="plates">
+      <Print image={portrait} eager />
+    </div>
+
+    <div class="prose">
+      <p>
+        School can be stressful. Working can be a lot. But when I'm feeling the weight of the
+        world, I turn to art, and I'm happy once more. So here's to everything artsy in my life.
+      </p>
+      <p>
+        PS. Some other (less photogenic, unfortunately) things that I like: history, gymnastics,
+        gymming, backpacking, running, biking, and driving around aimlessly (so any form of
+        transportation, really). I'm going to be pilot someday, too. You just wait.
+      </p>
+      <p>Can't get enough? I'm flattered. Please flatter me more by checking me out on social media.</p>
+    </div>
+
+    <p class="socials">
+      <a href="https://www.facebook.com/austin.cai.7" rel="me noopener" target="_blank">Facebook</a>
+      <a href="https://www.instagram.com/austins.cai/" rel="me noopener" target="_blank">Instagram</a>
+      <a href="/no.html">LinkedIn</a>
+    </p>
+  </article>
+</Shell>
