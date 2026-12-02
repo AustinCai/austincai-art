@@ -1,3 +1,6 @@
+import { readFile } from "node:fs/promises";
+import { imageMetadata } from "astro/assets/utils";
+
 // The catalogue — the source of truth for everything the site shows. Edit by
 // hand. Image paths are relative to public/images/; `full` is the original
 // upload (the highest-resolution file on disk), which every print links to.
@@ -271,8 +274,17 @@ export const imageUrl = (path: string) => `/images/${path}`;
 /** the 2000px copy in public/images/web/, for covers and lead images */
 export const largeUrl = (image: Img) => (image.full ? `/images/web/${image.full}` : imageUrl(image.src));
 
-/** what stands for a work in a list: its cover, else its first film's poster */
-export const coverUrl = (work: Work) => {
+/** what stands for a work in a list: its cover, else its first film's poster.
+    `ratio` is width / height, so a row of covers can share one height. */
+export async function coverOf(work: Work) {
   const cover = work.cover ?? work.images[0]?.src;
-  return cover ? imageUrl(cover) : `https://i.ytimg.com/vi/${work.videos![0]}/hqdefault.jpg`;
-};
+  if (!cover) {
+    return {
+      src: `https://i.ytimg.com/vi/${work.videos![0]}/hqdefault.jpg`,
+      alt: `Still from ${work.title}`,
+      ratio: 16 / 9,
+    };
+  }
+  const { width, height } = await imageMetadata(await readFile(`public/images/${cover}`));
+  return { src: imageUrl(cover), alt: work.images[0].alt, ratio: width / height };
+}

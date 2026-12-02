@@ -2,15 +2,18 @@
 import Shell from "../layouts/Shell.astro";
 import { experience } from "../data/career";
 import { essays, monthYear, trips } from "../data/entries";
-import { coverUrl, imageUrl, largeUrl, works } from "../data/works";
+import { coverOf, imageUrl, largeUrl, works } from "../data/works";
 
 // The cover story. Change the slug to put another work on the cover.
-const cover = works.find((work) => work.slug === "waterbottles")!;
-const coverLine = "Hundreds of translucent bottle forms, standing upright in sand.";
+const cover = works.find((work) => work.slug === "seated-series")!;
+const coverLine = "A chair, a toilet and a wheelchair, each tied to its surroundings with string.";
 
 // The works hung under the contents, in this order.
-const wall = ["seated-series", "ambivalent", "levity", "neon-form", "as-we-reach"].map(
-  (slug) => works.find((work) => work.slug === slug)!,
+const wall = await Promise.all(
+  ["waterbottles", "ambivalent", "neon-form", "as-we-reach"].map(async (slug) => {
+    const work = works.find((work) => work.slug === slug)!;
+    return { work, cover: await coverOf(work) };
+  }),
 );
 
 const latestTrips = (await trips()).slice(0, 3);
@@ -28,14 +31,18 @@ const now = experience[0];
   <h1 class="masthead">Austin Cai</h1>
 
   <section class="cover studio-dept">
-    <a class="cover-img" href={`/${cover.slug}.html`}>
+    <a href={`/${cover.slug}.html`}>
       <img src={largeUrl(cover.images[0])} alt={cover.images[0].alt} />
     </a>
     <div class="cover-lines">
-      <p class="dept-name">On the cover, from the studio</p>
-      <h2><a href={`/${cover.slug}.html`}>{cover.title}</a></h2>
-      <p class="dek">{coverLine}</p>
-      <p class="meta">{cover.medium}</p>
+      <div>
+        <p class="dept-name">On the cover, from the studio</p>
+        <h2><a href={`/${cover.slug}.html`}>{cover.title}</a></h2>
+      </div>
+      <div>
+        <p class="dek">{coverLine}</p>
+        <p class="meta">{cover.medium}</p>
+      </div>
     </div>
   </section>
 
@@ -113,12 +120,12 @@ const now = experience[0];
       <h2>From the studio</h2>
       <a class="more" href="/studio.html">See all {works.length} works</a>
     </div>
-    <div class="wall-row">
+    <div class="shelf one-row">
       {
-        wall.map((work) => (
-          <a href={`/${work.slug}.html`}>
-            <img src={coverUrl(work)} alt={work.images[0].alt} loading="lazy" />
-            <span>{work.title}</span>
+        wall.map(({ work, cover }) => (
+          <a href={`/${work.slug}.html`} style={`--r: ${cover.ratio.toFixed(3)}`}>
+            <img src={cover.src} alt={cover.alt} loading="lazy" />
+            <h3>{work.title}</h3>
           </a>
         ))
       }

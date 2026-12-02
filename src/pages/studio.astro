@@ -1,8 +1,9 @@
 ---
 import Shell from "../layouts/Shell.astro";
-import { coverUrl, imageUrl, works } from "../data/works";
+import { coverOf, imageUrl, works } from "../data/works";
 
 const groups = [...new Set(works.map((work) => work.group))];
+const shelf = await Promise.all(works.map(async (work) => ({ work, cover: await coverOf(work) })));
 ---
 
 <Shell
@@ -22,12 +23,12 @@ const groups = [...new Set(works.map((work) => work.group))];
     groups.map((group) => (
       <section class="group" id={group.toLowerCase()}>
         <h2>{group}</h2>
-        <div class="tiles">
-          {works.map(
-            (work) =>
+        <div class="shelf">
+          {shelf.map(
+            ({ work, cover }) =>
               work.group === group && (
-                <a class="tile" href={`/${work.slug}.html`}>
-                  <img src={coverUrl(work)} alt={work.images[0]?.alt ?? `Still from ${work.title}`} loading="lazy" />
+                <a href={`/${work.slug}.html`} style={`--r: ${cover.ratio.toFixed(3)}`}>
+                  <img src={cover.src} alt={cover.alt} loading="lazy" />
                   <h3>{work.title}</h3>
                   <p class="meta">{work.medium}</p>
                 </a>
