@@ -1,13 +1,31 @@
 # austincai.com
 
-Austin's Art, migrated off Weebly. Astro, built to static HTML, deployed to
-GitHub Pages at [austincai.com](https://austincai.com).
+Austin's personal site: work, art, travel and writing. Astro, built to static
+HTML, deployed to GitHub Pages at [austincai.com](https://austincai.com).
 
-The design is "the Darkroom": one committed dark theme where each work is a
-white-matted print on a near-black wall, and prints develop out of the dark —
-on hover from the home-page index, on scroll inside a work's page. Type is
-Schibsted Grotesk + Space Mono; the accent is safelight red. Without
-JavaScript (or with reduced motion) every print is simply visible.
+The design is "the Periodical": the site is a magazine. The home page is a
+cover (a Didone nameplate, a cover story, a table of contents) and there are
+four departments, each with its own spot colour:
+
+| Department | Page | Where its content lives |
+|---|---|---|
+| Work | `/work.html` | `src/data/career.ts` |
+| Studio | `/studio.html` and one page per work | `src/data/works.ts` |
+| Field Notes | `/field-notes.html` and one page per trip | `src/content/field-notes/*.md` |
+| Writing | `/writing.html` and one page per essay | `src/content/writing/*.md` |
+
+Type is Bodoni Moda, Newsreader and Archivo. No JavaScript.
+
+## Adding content
+
+- **A trip:** put the photos in `public/images/travel/`, copy
+  `src/content/field-notes/sample-trip.md`, and list the photos at the top.
+- **An essay:** copy `src/content/writing/sample-essay.md`.
+- **The résumé:** fill in the `[BRACKETED]` placeholders in `src/data/career.ts`.
+- **The cover story:** change the slug at the top of `src/pages/index.astro`.
+
+Entries with `draft: true` show under `npm run dev` and are left out of the
+built site. The two sample entries are drafts.
 
 ## Layout
 
@@ -19,11 +37,17 @@ public/images/        every image variant Weebly had, byte-for-byte —
                       history if ever wanted, and don't re-add via
                       harvest.py
 public/manifest.json  what came from where: source URL, sha256, size
-src/data/works.ts     the catalogue — source of truth, edit by hand
-src/layouts/          Shell.astro: head, header, footer, develop-on-scroll
-src/components/       Print.astro (one matted print), Redirect.astro
-src/pages/            index (the index + easel), [slug] (work pages),
-                      about, no, plus one stub per legacy redirect
+public/images/web/    2000px copies of the full-resolution uploads, used for
+                      the cover and the lead image on a work's page
+public/images/travel/ Field Notes photographs
+src/data/works.ts     the art catalogue — source of truth, edit by hand
+src/data/career.ts    the Work page
+src/content/          Field Notes and Writing, one Markdown file per entry
+src/layouts/          Shell.astro: head, nameplate, department nav, colophon
+src/components/       Redirect.astro
+src/pages/            index (the cover), work, studio, field-notes, writing,
+                      [slug] (a studio work), about, no, plus one stub per
+                      legacy redirect
 scripts/harvest.py    re-downloads the archive from Weebly (stdlib only)
 scripts/extract_content.py   one-time: archive/ -> the retired pages.ts model
 ```
@@ -53,10 +77,10 @@ published. Any existing link or bookmark keeps working. Renaming a slug in
 Five old URLs no longer have their own page and are emitted as meta-refresh
 redirects instead: `/seated-one.html`, `/seated-two.html`, `/seated-three.html`
 land on their anchor inside `/seated-series.html`; `/installation.html` and
-`/illustration.html` land on the matching group on the home index.
+`/illustration.html` land on the matching group on `/studio.html`.
 
-`/no.html` is unlinked from the nav on purpose; About's "LinkedIn" icon points
-at it. It was a joke on the original site and it still is.
+`/no.html` is unlinked. It was the old site's "No LinkedIn. Just art." joke;
+the address still works and now points at the Work page.
 
 ## Images
 
@@ -78,7 +102,11 @@ In the rendered pages, an artwork's thumbnail links to its full-resolution
 upload where one exists (`full` in `pages.ts`); the same goes for each frame of
 the Doodles gallery.
 
-Nothing is optimised at build time. If page weight becomes a problem, move the
+`public/images/web/` holds a 2000px JPEG of each full-resolution upload (the
+originals run to 9000px). Regenerate one with
+`sips -Z 2000 -s format jpeg -s formatOptions 78 <file> --out web/<file>`.
+
+Nothing else is optimised at build time. If page weight becomes a problem, move the
 displayed images into `src/assets/` and run them through `astro:assets` — the
 originals in `public/images/` stay untouched either way.
 
