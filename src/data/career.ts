@@ -27,20 +27,14 @@ export const experience: Role[] = [
     title: "[ROLE]",
     summary: "[ONE OR TWO SENTENCES.]",
   },
-  {
-    years: "[YEARS]",
-    org: "[COMPANY BEFORE THAT]",
-    title: "[ROLE]",
-    summary: "[ONE OR TWO SENTENCES.]",
-  },
 ];
 
 export const education: Role[] = [
   {
     years: "[YEARS]",
-    org: "[SCHOOL]",
+    org: "Stanford University",
     title: "[DEGREE]",
-    summary: "[ANYTHING WORTH A LINE: taiko, a thesis, a studio practice.]",
+    summary: "Played with Stanford Taiko. [ANYTHING ELSE WORTH A LINE: a thesis, a studio practice.]",
   },
 ];
 
