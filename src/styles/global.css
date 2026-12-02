@@ -463,6 +463,25 @@ main {
   margin-top: 6px;
 }
 
+.ledger-row .points {
+  margin: 0;
+  padding: 0 0 0 1.1em;
+  max-width: 36em;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.ledger-row .points li::marker {
+  color: var(--dept);
+}
+
+.ledger-row .meta {
+  margin-top: 4px;
+}
+
 .ledger-row .summary {
   max-width: 34em;
 }

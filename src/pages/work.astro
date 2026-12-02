@@ -1,6 +1,6 @@
 ---
 import Shell from "../layouts/Shell.astro";
-import { education, experience, headline, intro, linkedin } from "../data/career";
+import { education, experience, headline, intro, languages, linkedin } from "../data/career";
 
 const sections = [
   { name: "Experience", rows: experience },
@@ -8,12 +8,12 @@ const sections = [
 ];
 ---
 
-<Shell title="Work · Austin Cai" path="/work.html" description={headline} dept="work">
+<Shell title="Work · Austin Cai" path="/work.html" description={intro} dept="work">
   <header class="head">
     <p class="dept-name">Work</p>
     <h1>{headline}</h1>
     <p class="dek">{intro}</p>
-    <a class="more" href={linkedin} rel="me noopener">The same story on LinkedIn</a>
+    <a class="more" href={linkedin} rel="me noopener">See the profile on LinkedIn</a>
   </header>
 
   {
@@ -26,11 +26,26 @@ const sections = [
             <div>
               <h3>{row.org}</h3>
               <p class="role">{row.title}</p>
+              {row.where && <p class="meta">{row.where}</p>}
             </div>
-            <p class="summary">{row.summary}</p>
+            {row.points.length > 0 && (
+              <ul class="points">
+                {row.points.map((point) => (
+                  <li>{point}</li>
+                ))}
+              </ul>
+            )}
           </div>
         ))}
       </section>
     ))
   }
+
+  <section class="ledger">
+    <h2>Languages</h2>
+    <div class="ledger-row">
+      <p class="years"></p>
+      <p class="summary">{languages}</p>
+    </div>
+  </section>
 </Shell>
