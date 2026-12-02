@@ -145,6 +145,10 @@ main {
   align-items: baseline;
   justify-content: space-between;
   gap: 4px 28px;
+  /* the masthead's tight line-height lets its text box reach up over the
+     header; keep the links above it so they stay clickable */
+  position: relative;
+  z-index: 1;
 }
 
 .nameplate {
