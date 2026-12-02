@@ -1,9 +1,11 @@
 // Builds public/images/web/: the copies of the art the site displays.
 //
 // Many uploads carry a black frame baked into the file, uneven from side to
-// side. Each copy has that frame trimmed off. A work photographed on a black
-// ground (the frame is really the backdrop) is trimmed to the object and then
-// given an even black margin instead, so the object sits centred.
+// side. Each copy has that frame trimmed and redrawn at one even width: the
+// width of the gutters between the panels of a composite, so frame and gutters
+// match, or a set share of the long side when there are no gutters. A work
+// photographed on a black ground (the frame is really the backdrop) is trimmed
+// to the object and given a wider even margin, so the object sits centred.
 // Copies are JPEGs at most 2000px on the long side; the originals in
 // public/images/ are never touched.
 //
@@ -18,6 +20,8 @@ const LINE = 0.97; // a row or column is frame if this share of it is dark
 const GROUND = 0.6; // past the frame, edges this dark mean an object on a black ground
 const INSET = 2; // extra pixels taken past a frame, to drop JPEG ringing at its edge
 const MARGIN = 0.08; // the even margin around an object on a black ground, of its long side
+const BORDER = 0.02; // the redrawn frame when a work has no gutters, of its long side
+const THIN = 0.01; // a frame thinner than this share of the long side is an edge artifact, not a frame
 
 const paths = new Set();
 for (const work of works) {
@@ -53,7 +57,9 @@ for (const path of paths) {
   while (left < right && col(left) >= LINE) left++;
   while (right > left && col(right) >= LINE) right--;
 
-  const framed = top > 0 || left > 0 || bottom < h - 1 || right < w - 1;
+  const thickest = Math.max(top, left, h - 1 - bottom, w - 1 - right);
+  const framed = thickest > 0;
+  const realFrame = thickest >= THIN * Math.max(w, h);
   const onGround =
     framed && Math.min(row(top), row(bottom), col(left), col(right)) >= GROUND;
   if (framed && !onGround) {
@@ -64,22 +70,57 @@ for (const path of paths) {
     if (right < w - 1) right -= INSET;
   }
 
-  let image = source.extract({ left, top, width: right - left + 1, height: bottom - top + 1 });
-  if (onGround) {
-    const pad = Math.round(MARGIN * Math.max(right - left + 1, bottom - top + 1));
-    // the ground colour, sampled from the trimmed-off corner
-    const i = 0;
-    const background = { r: data[i], g: data[i + 1], b: data[i + 2] };
-    image = sharp(await image.toBuffer()).extend({ top: pad, bottom: pad, left: pad, right: pad, background });
+  // the widest run of all-dark lines inside the trimmed box: a composite's gutter
+  const gutter = () => {
+    let best = 0;
+    for (const [from, to, dark] of [
+      [top, bottom, row],
+      [left, right, col],
+    ]) {
+      let run = 0;
+      for (let k = from; k <= to; k++) {
+        run = dark(k) >= LINE ? run + 1 : 0;
+        best = Math.max(best, run);
+      }
+    }
+    return best;
+  };
+
+  const long = Math.max(right - left + 1, bottom - top + 1);
+  let pad = 0;
+  if (onGround) pad = Math.round(MARGIN * long);
+  else if (realFrame) pad = gutter() || Math.round(BORDER * long);
+
+  // Each step is written out before the next: sharp otherwise runs resize
+  // before extend, whatever order the calls are made in, and the margin would
+  // be added at the reduced size.
+  const lossless = { compressionLevel: 0 };
+  let buffer = await source
+    .extract({ left, top, width: right - left + 1, height: bottom - top + 1 })
+    .png(lossless)
+    .toBuffer();
+  if (pad > 0) {
+    // the frame's own colour, sampled from the trimmed-off corner
+    const background = { r: data[0], g: data[1], b: data[2] };
+    buffer = await sharp(buffer)
+      .extend({ top: pad, bottom: pad, left: pad, right: pad, background })
+      .png(lossless)
+      .toBuffer();
   }
 
   const out = `public/images/${webPath(path)}`;
   await mkdir(dirname(out), { recursive: true });
-  await image
+  await sharp(buffer)
     .resize({ width: 2000, height: 2000, fit: "inside", withoutEnlargement: true })
     .jpeg({ quality: 80, mozjpeg: true })
     .toFile(out);
 
-  const kind = onGround ? "object on black, re-margined" : framed ? "frame trimmed" : "no frame";
+  const kind = onGround
+    ? `object on black, even ${pad}px margin`
+    : realFrame
+      ? `frame redrawn at an even ${pad}px`
+      : framed
+        ? "thin edge trimmed"
+        : "no frame";
   console.log(`${path}: ${kind} (cut t${top} b${h - 1 - bottom} l${left} r${w - 1 - right})`);
 }

@@ -104,8 +104,9 @@ the Doodles gallery.
 
 The site displays copies, never the uploads themselves. Many uploads have a
 black frame baked in, uneven from side to side, so `scripts/prepare_images.mjs`
-trims it off; a work photographed on a black ground is instead trimmed to the
-object and given an even black margin. It writes JPEGs, at most 2000px, to
+trims it and redraws it at one even width (a composite's frame matches its own
+gutters); a work photographed on a black ground is trimmed to the object and
+given a wider even margin. It writes JPEGs, at most 2000px, to
 `public/images/web/`. Re-run it after adding or changing an image in
 `works.ts`:
 
