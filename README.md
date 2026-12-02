@@ -37,8 +37,8 @@ public/images/        every image variant Weebly had, byte-for-byte —
                       history if ever wanted, and don't re-add via
                       harvest.py
 public/manifest.json  what came from where: source URL, sha256, size
-public/images/web/    2000px copies of the full-resolution uploads, used for
-                      the cover and the lead image on a work's page
+public/images/web/    the copies the site displays, built by
+                      scripts/prepare_images.mjs (frames trimmed, ≤2000px)
 public/images/travel/ Field Notes photographs
 src/data/works.ts     the art catalogue — source of truth, edit by hand
 src/data/career.ts    the Work page
@@ -102,9 +102,16 @@ In the rendered pages, an artwork's thumbnail links to its full-resolution
 upload where one exists (`full` in `pages.ts`); the same goes for each frame of
 the Doodles gallery.
 
-`public/images/web/` holds a 2000px JPEG of each full-resolution upload (the
-originals run to 9000px). Regenerate one with
-`sips -Z 2000 -s format jpeg -s formatOptions 78 <file> --out web/<file>`.
+The site displays copies, never the uploads themselves. Many uploads have a
+black frame baked in, uneven from side to side, so `scripts/prepare_images.mjs`
+trims it off; a work photographed on a black ground is instead trimmed to the
+object and given an even black margin. It writes JPEGs, at most 2000px, to
+`public/images/web/`. Re-run it after adding or changing an image in
+`works.ts`:
+
+```sh
+node scripts/prepare_images.mjs
+```
 
 Nothing else is optimised at build time. If page weight becomes a problem, move the
 displayed images into `src/assets/` and run them through `astro:assets` — the

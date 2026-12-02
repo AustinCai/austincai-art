@@ -271,8 +271,13 @@ export const works: Work[] = [
 export const num = (i: number) => String(i + 1).padStart(2, "0");
 export const imageUrl = (path: string) => `/images/${path}`;
 
-/** the 2000px copy in public/images/web/, for covers and lead images */
-export const largeUrl = (image: Img) => (image.full ? `/images/web/${image.full}` : imageUrl(image.src));
+/** where scripts/prepare_images.mjs puts the display copy of an upload: framing
+    trimmed, at most 2000px, always JPEG */
+export const webPath = (path: string) => `web/${path.replace(/\.\w+$/, ".jpg")}`;
+export const displayUrl = (path: string) => imageUrl(webPath(path));
+
+/** the large display copy, for the cover and a work's own page */
+export const largeUrl = (image: Img) => displayUrl(image.full ?? image.src);
 
 /** what stands for a work in a list: its cover, else its first film's poster.
     `ratio` is width / height, so a row of covers can share one height. */
@@ -285,6 +290,6 @@ export async function coverOf(work: Work) {
       ratio: 16 / 9,
     };
   }
-  const { width, height } = await imageMetadata(await readFile(`public/images/${cover}`));
-  return { src: imageUrl(cover), alt: work.images[0].alt, ratio: width / height };
+  const { width, height } = await imageMetadata(await readFile(`public/images/${webPath(cover)}`));
+  return { src: displayUrl(cover), alt: work.images[0].alt, ratio: width / height };
 }

@@ -1,6 +1,6 @@
 ---
 import Shell from "../layouts/Shell.astro";
-import { imageUrl, largeUrl, works, type Work } from "../data/works";
+import { displayUrl, imageUrl, largeUrl, works, type Work } from "../data/works";
 
 export function getStaticPaths() {
   return works.map((work, i) => ({ params: { slug: work.slug }, props: { work, i } }));
@@ -33,7 +33,7 @@ const contactSheet = work.slug === "doodles";
         <div class="sheet">
           {work.images.map((image) => (
             <a href={imageUrl(image.full ?? image.src)} title="Open full resolution">
-              <img src={imageUrl(image.src)} alt={image.alt} loading="lazy" />
+              <img src={displayUrl(image.src)} alt={image.alt} loading="lazy" />
             </a>
           ))}
         </div>
