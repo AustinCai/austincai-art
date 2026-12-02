@@ -1,0 +1,42 @@
+---
+import Shell from "../layouts/Shell.astro";
+import { monthYear, trips } from "../data/entries";
+import { imageUrl } from "../data/works";
+
+const all = await trips();
+---
+
+<Shell
+  title="Field Notes · Austin Cai"
+  path="/field-notes.html"
+  description="Photographs from Austin Cai's travels, with a few lines each."
+  dept="field"
+>
+  <header class="head">
+    <p class="dept-name">Field Notes</p>
+    <h1>Photographs from the road</h1>
+    <p class="dek">Mostly pictures, with a few lines about where and why.</p>
+  </header>
+
+  {
+    all.length > 0 ? (
+      <div class="entries">
+        {all.map((trip) => (
+          <a class="entry" href={`/field-notes/${trip.id}.html`}>
+            <img src={imageUrl(trip.data.photos[0].src)} alt={trip.data.photos[0].alt} loading="lazy" />
+            <div>
+              {trip.data.draft && <p class="draft-flag">Draft, local only</p>}
+              <p class="meta">
+                {trip.data.place}, {monthYear(trip.data.date)}
+              </p>
+              <h2>{trip.data.title}</h2>
+              {trip.data.dek && <p class="dek">{trip.data.dek}</p>}
+            </div>
+          </a>
+        ))}
+      </div>
+    ) : (
+      <p class="empty">No trips filed yet. The first set of photographs will appear here.</p>
+    )
+  }
+</Shell>

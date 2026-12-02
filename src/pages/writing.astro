@@ -1,0 +1,32 @@
+---
+import Shell from "../layouts/Shell.astro";
+import { essays, monthYear } from "../data/entries";
+
+const all = await essays();
+---
+
+<Shell title="Writing · Austin Cai" path="/writing.html" description="Essays by Austin Cai." dept="writing">
+  <header class="head">
+    <p class="dept-name">Writing</p>
+    <h1>Essays</h1>
+  </header>
+
+  {
+    all.length > 0 ? (
+      <div class="entries">
+        {all.map((essay) => (
+          <a class="entry textual" href={`/writing/${essay.id}.html`}>
+            <p class="meta">{monthYear(essay.data.date)}</p>
+            <div>
+              {essay.data.draft && <p class="draft-flag">Draft, local only</p>}
+              <h2>{essay.data.title}</h2>
+              {essay.data.dek && <p class="dek">{essay.data.dek}</p>}
+            </div>
+          </a>
+        ))}
+      </div>
+    ) : (
+      <p class="empty">No essays yet. The first one will run here.</p>
+    )
+  }
+</Shell>

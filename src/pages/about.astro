@@ -2,26 +2,22 @@
 import Shell from "../layouts/Shell.astro";
 ---
 
-<Shell
-  title="About · Austin Cai"
-  path="/about.html"
-  description="About Austin Cai."
-  current="about"
->
-  <article class="work">
-    <header class="work-head">
-      <p class="eyebrow">About</p>
-      <h1>Hi, I’m Austin</h1>
-    </header>
+<Shell title="About · Austin Cai" path="/about.html" description="About Austin Cai.">
+  <header class="head">
+    <h1>Hi, I’m Austin</h1>
+    <p class="dek">[A SHORT BIO: two or three sentences in your own voice.]</p>
+  </header>
 
-    <div class="prose">
-      <p>A fresh bio is on its way. Until then, the work says it better — <a href="/">start with the index</a>.</p>
-    </div>
-
-    <p class="socials">
-      <a href="https://www.facebook.com/austin.cai.7" rel="me noopener" target="_blank">Facebook</a>
-      <a href="https://www.instagram.com/austins.cai/" rel="me noopener" target="_blank">Instagram</a>
-      <a href="/no.html">LinkedIn</a>
+  <div class="prose">
+    <p>
+      This site has four departments. <a href="/work.html">Work</a> is the day job,
+      <a href="/studio.html">Studio</a> is the art, <a href="/field-notes.html">Field Notes</a> is travel
+      photography, and <a href="/writing.html">Writing</a> is where essays go.
     </p>
-  </article>
+    <p>
+      Find me on <a href="https://www.linkedin.com/in/austinscai/" rel="me noopener">LinkedIn</a>,
+      <a href="https://www.instagram.com/austins.cai/" rel="me noopener">Instagram</a> and
+      <a href="https://www.facebook.com/austin.cai.7" rel="me noopener">Facebook</a>.
+    </p>
+  </div>
 </Shell>

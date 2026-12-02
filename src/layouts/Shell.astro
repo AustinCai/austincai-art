@@ -1,6 +1,8 @@
 ---
 import "../styles/global.css";
 
+export type Dept = "work" | "studio" | "field" | "writing";
+
 interface Props {
   title: string;
   /** canonical path, e.g. "/seated-series.html" */
@@ -8,18 +10,27 @@ interface Props {
   description?: string;
   /** absolute-from-root image path for social cards */
   ogImage?: string;
-  current?: "index" | "about";
-  /** the home page carries the name in its own masthead */
-  hideName?: boolean;
+  /** the department this page belongs to; colours the page and marks the nav */
+  dept?: Dept;
+  /** the home page prints the name as its masthead instead of in the header */
+  cover?: boolean;
 }
 
-const { title, path, description, ogImage, current, hideName } = Astro.props;
+const { title, path, description, ogImage, dept, cover } = Astro.props;
 
-// The whole identity in one favicon: a safelight in the dark.
+const departments: { dept: Dept; label: string; href: string }[] = [
+  { dept: "work", label: "Work", href: "/work.html" },
+  { dept: "studio", label: "Studio", href: "/studio.html" },
+  { dept: "field", label: "Field Notes", href: "/field-notes.html" },
+  { dept: "writing", label: "Writing", href: "/writing.html" },
+];
+
+const printed = new Date().toLocaleDateString("en-US", { month: "long", year: "numeric" });
+
 const favicon =
   "data:image/svg+xml," +
   encodeURIComponent(
-    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#131210"/><circle cx="32" cy="32" r="13" fill="#E24429"/></svg>',
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#fff"/><rect width="64" height="9" fill="#000"/><text x="32" y="52" text-anchor="middle" font-family="Didot, Bodoni 72, serif" font-weight="700" font-size="46">A</text></svg>',
   );
 ---
 
@@ -38,46 +49,35 @@ const favicon =
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;900&family=Space+Mono:wght@400;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,800;1,6..96,500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap"
     />
-    <script is:inline>
-      // Prints develop out of the dark as they enter the viewport. The hiding
-      // filter is gated on .anim, added here, so without JavaScript (or with
-      // reduced motion) every print is simply visible.
-      (() => {
-        if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-        document.documentElement.classList.add("anim");
-        addEventListener("DOMContentLoaded", () => {
-          const io = new IntersectionObserver(
-            (entries) => {
-              for (const entry of entries)
-                if (entry.isIntersecting) {
-                  entry.target.classList.add("devgo");
-                  io.unobserve(entry.target);
-                }
-            },
-            { threshold: 0.15, rootMargin: "0px 0px -6% 0px" },
-          );
-          document.querySelectorAll(".dev").forEach((el) => io.observe(el));
-        });
-      })();
-    </script>
   </head>
-  <body>
-    <header class="bar">
-      {hideName ? <span /> : <a class="name" href="/">AUSTIN&nbsp;CAI</a>}
-      <nav aria-label="Main">
-        <a href="/" aria-current={current === "index" ? "page" : undefined}>Index</a>
-        <a href="/about.html" aria-current={current === "about" ? "page" : undefined}>About</a>
+  <body class={dept && `${dept}-dept`}>
+    <header class="top">
+      {cover ? <span class="meta">{printed}</span> : <a class="nameplate" href="/">Austin Cai</a>}
+      <nav aria-label="Departments">
+        {
+          departments.map((d) => (
+            <a class={`${d.dept}-dept`} href={d.href} aria-current={d.dept === dept ? "page" : undefined}>
+              {d.label}
+            </a>
+          ))
+        }
       </nav>
     </header>
+    {!cover && <div class="top-rule" />}
 
     <main><slot /></main>
 
-    <footer class="foot">
-      <span>AUSTIN CAI</span>
-      <span>lights off — the work stays up</span>
-      <span>austincai.com</span>
+    <footer class="colophon">
+      <div class="colophon-in">
+        <span>Austin Cai. Set in Bodoni Moda, Newsreader and Archivo.</span>
+        <nav aria-label="Elsewhere">
+          <a href="/about.html">About</a>
+          <a href="https://www.linkedin.com/in/austinscai/" rel="me noopener">LinkedIn</a>
+          <a href="https://www.instagram.com/austins.cai/" rel="me noopener">Instagram</a>
+        </nav>
+      </div>
     </footer>
   </body>
 </html>

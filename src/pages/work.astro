@@ -1,0 +1,36 @@
+---
+import Shell from "../layouts/Shell.astro";
+import { education, experience, headline, intro, linkedin } from "../data/career";
+
+const sections = [
+  { name: "Experience", rows: experience },
+  { name: "Education", rows: education },
+];
+---
+
+<Shell title="Work · Austin Cai" path="/work.html" description={headline} dept="work">
+  <header class="head">
+    <p class="dept-name">Work</p>
+    <h1>{headline}</h1>
+    <p class="dek">{intro}</p>
+    <a class="more" href={linkedin} rel="me noopener">The same story on LinkedIn</a>
+  </header>
+
+  {
+    sections.map((section) => (
+      <section class="ledger">
+        <h2>{section.name}</h2>
+        {section.rows.map((row) => (
+          <div class="ledger-row">
+            <p class="years">{row.years}</p>
+            <div>
+              <h3>{row.org}</h3>
+              <p class="role">{row.title}</p>
+            </div>
+            <p class="summary">{row.summary}</p>
+          </div>
+        ))}
+      </section>
+    ))
+  }
+</Shell>

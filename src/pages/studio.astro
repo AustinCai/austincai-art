@@ -1,0 +1,40 @@
+---
+import Shell from "../layouts/Shell.astro";
+import { coverUrl, imageUrl, works } from "../data/works";
+
+const groups = [...new Set(works.map((work) => work.group))];
+---
+
+<Shell
+  title="Studio · Austin Cai"
+  path="/studio.html"
+  description="The art of Austin Cai: installation, illustration, doodles and taiko performance."
+  ogImage={imageUrl(works[0].images[0].src)}
+  dept="studio"
+>
+  <header class="head">
+    <p class="dept-name">Studio</p>
+    <h1>Things made by hand</h1>
+    <p class="dek">{works.length} works: installations in string and sand, charcoal drawings, a sketchbook of doodles, and taiko.</p>
+  </header>
+
+  {
+    groups.map((group) => (
+      <section class="group" id={group.toLowerCase()}>
+        <h2>{group}</h2>
+        <div class="tiles">
+          {works.map(
+            (work) =>
+              work.group === group && (
+                <a class="tile" href={`/${work.slug}.html`}>
+                  <img src={coverUrl(work)} alt={work.images[0]?.alt ?? `Still from ${work.title}`} loading="lazy" />
+                  <h3>{work.title}</h3>
+                  <p class="meta">{work.medium}</p>
+                </a>
+              ),
+          )}
+        </div>
+      </section>
+    ))
+  }
+</Shell>

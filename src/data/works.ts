@@ -267,3 +267,12 @@ export const works: Work[] = [
 
 export const num = (i: number) => String(i + 1).padStart(2, "0");
 export const imageUrl = (path: string) => `/images/${path}`;
+
+/** the 2000px copy in public/images/web/, for covers and lead images */
+export const largeUrl = (image: Img) => (image.full ? `/images/web/${image.full}` : imageUrl(image.src));
+
+/** what stands for a work in a list: its cover, else its first film's poster */
+export const coverUrl = (work: Work) => {
+  const cover = work.cover ?? work.images[0]?.src;
+  return cover ? imageUrl(cover) : `https://i.ytimg.com/vi/${work.videos![0]}/hqdefault.jpg`;
+};

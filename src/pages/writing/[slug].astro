@@ -1,0 +1,30 @@
+---
+import { render } from "astro:content";
+import Shell from "../../layouts/Shell.astro";
+import { essays, monthYear } from "../../data/entries";
+
+export async function getStaticPaths() {
+  return (await essays()).map((essay) => ({ params: { slug: essay.id }, props: { essay } }));
+}
+
+const { essay } = Astro.props;
+const { Content } = await render(essay);
+---
+
+<Shell
+  title={`${essay.data.title} · Austin Cai`}
+  path={`/writing/${essay.id}.html`}
+  description={essay.data.dek}
+  dept="writing"
+>
+  <article>
+    <header class="head">
+      <p class="dept-name"><a href="/writing.html">Writing</a></p>
+      <h1>{essay.data.title}</h1>
+      {essay.data.dek && <p class="dek">{essay.data.dek}</p>}
+      <p class="meta">{monthYear(essay.data.date)}</p>
+    </header>
+
+    <div class="prose essay"><Content /></div>
+  </article>
+</Shell>

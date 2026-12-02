@@ -1,117 +1,127 @@
 ---
 import Shell from "../layouts/Shell.astro";
-import { imageUrl, num, works } from "../data/works";
+import { experience } from "../data/career";
+import { essays, monthYear, trips } from "../data/entries";
+import { coverUrl, imageUrl, largeUrl, works } from "../data/works";
 
-const groups = [...new Set(works.map((work) => work.group))];
+// The cover story. Change the slug to put another work on the cover.
+const cover = works.find((work) => work.slug === "waterbottles")!;
+const coverLine = "Hundreds of translucent bottle forms, standing upright in sand.";
 
-// what the easel shows per row, serialized into the inline script below
-const easel = works.map((work, i) => {
-  const cover = work.cover ?? work.images[0]?.src;
-  return {
-    cover: cover ? imageUrl(cover) : null,
-    alt: work.images[0]?.alt ?? "",
-    plate: `NO. ${num(i)} — ${work.title.toUpperCase()} · ${work.medium}`,
-  };
-});
+// The works hung under the contents, in this order.
+const wall = ["seated-series", "ambivalent", "levity", "neon-form", "as-we-reach"].map(
+  (slug) => works.find((work) => work.slug === slug)!,
+);
+
+const latestTrips = (await trips()).slice(0, 3);
+const latestEssays = (await essays()).slice(0, 3);
+const now = experience[0];
 ---
 
 <Shell
-  title="Austin Cai · Art"
+  title="Austin Cai"
   path="/"
-  description="The art of Austin Cai — installation, illustration, doodles, and taiko performance."
-  ogImage={imageUrl(works[0].images[0].src)}
-  current="index"
-  hideName
+  description="Austin Cai: work, studio, field notes and writing."
+  ogImage={imageUrl(cover.images[0].src)}
+  cover
 >
-  <header class="mast">
-    <h1>Austin&nbsp;Cai</h1>
-    <pre>{`ART, AFTER HOURS\n${works.length} WORKS\nAUSTINCAI.COM`}</pre>
-  </header>
+  <h1 class="masthead">Austin Cai</h1>
 
-  <div class="index-body">
-    <div class="catalogue">
+  <section class="cover studio-dept">
+    <a class="cover-img" href={`/${cover.slug}.html`}>
+      <img src={largeUrl(cover.images[0])} alt={cover.images[0].alt} />
+    </a>
+    <div class="cover-lines">
+      <p class="dept-name">On the cover, from the studio</p>
+      <h2><a href={`/${cover.slug}.html`}>{cover.title}</a></h2>
+      <p class="dek">{coverLine}</p>
+      <p class="meta">{cover.medium}</p>
+    </div>
+  </section>
+
+  <div class="contents">
+    <section class="work-dept">
+      <h2><a href="/work.html">Work</a></h2>
+      <p>{now.title} at {now.org}, building Albus, an AI assistant for identity data.</p>
+      <a class="more" href="/work.html">Read the résumé</a>
+    </section>
+
+    <section class="studio-dept">
+      <h2><a href="/studio.html">Studio</a></h2>
+      <ul>
+        {
+          works.slice(0, 3).map((work) => (
+            <li>
+              <a href={`/${work.slug}.html`}>
+                {work.title}
+                <span class="meta">{work.medium}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <a class="more" href="/studio.html">See all {works.length} works</a>
+    </section>
+
+    <section class="field-dept">
+      <h2><a href="/field-notes.html">Field Notes</a></h2>
       {
-        groups.map((group) => (
-          <section class="group" id={group.toLowerCase()}>
-            <h2 class="group-hd">{group}</h2>
-            <div class="rows">
-              {works.map(
-                (work, i) =>
-                  work.group === group && (
-                    <a class="idx-row" href={`/${work.slug}.html`} data-i={i}>
-                      <span class="no">{num(i)}</span>
-                      <span class="ttl">{work.title}</span>
-                      <span class="med">{work.medium}</span>
-                    </a>
-                  ),
-              )}
-            </div>
-          </section>
+        latestTrips.length > 0 ? (
+          <ul>
+            {latestTrips.map((trip) => (
+              <li>
+                <a href={`/field-notes/${trip.id}.html`}>
+                  {trip.data.title}
+                  <span class="meta">
+                    {trip.data.place}, {monthYear(trip.data.date)}
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p class="quiet">Photographs from the road, with a few lines each. No trips filed yet.</p>
+        )
+      }
+      <a class="more" href="/field-notes.html">Open Field Notes</a>
+    </section>
+
+    <section class="writing-dept">
+      <h2><a href="/writing.html">Writing</a></h2>
+      {
+        latestEssays.length > 0 ? (
+          <ul>
+            {latestEssays.map((essay) => (
+              <li>
+                <a href={`/writing/${essay.id}.html`}>
+                  {essay.data.title}
+                  <span class="meta">{monthYear(essay.data.date)}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p class="quiet">No essays yet. The first one will run here.</p>
+        )
+      }
+      <a class="more" href="/writing.html">Open Writing</a>
+    </section>
+  </div>
+
+  <section class="wall studio-dept">
+    <div class="wall-head">
+      <h2>From the studio</h2>
+      <a class="more" href="/studio.html">See all {works.length} works</a>
+    </div>
+    <div class="wall-row">
+      {
+        wall.map((work) => (
+          <a href={`/${work.slug}.html`}>
+            <img src={coverUrl(work)} alt={work.images[0].alt} loading="lazy" />
+            <span>{work.title}</span>
+          </a>
         ))
       }
     </div>
-
-    <aside class="easel" aria-hidden="true">
-      <div class="print" id="easel-print">
-        <img id="easel-img" alt="" />
-        <div class="easel-video" id="easel-video">FILM — PLAY IT INSIDE</div>
-      </div>
-      <p class="placard" id="easel-plate"></p>
-      <p class="hint">Hover to develop · click to walk in</p>
-    </aside>
-  </div>
-
-  <script define:vars={{ easel }}>
-    const rows = [...document.querySelectorAll(".idx-row")];
-    const printBox = document.getElementById("easel-print");
-    const img = document.getElementById("easel-img");
-    const video = document.getElementById("easel-video");
-    const plate = document.getElementById("easel-plate");
-    let current = -1;
-
-    const reveal = () => {
-      printBox.classList.remove("devgo");
-      void printBox.offsetWidth;
-      printBox.classList.add("devgo");
-    };
-    img.addEventListener("load", reveal);
-
-    function set(i) {
-      if (i === current) return;
-      current = i;
-      rows.forEach((row) => row.classList.toggle("hot", Number(row.dataset.i) === i));
-      const d = easel[i];
-      plate.textContent = d.plate;
-      img.style.display = d.cover ? "" : "none";
-      video.style.display = d.cover ? "none" : "flex";
-      if (d.cover) {
-        img.alt = d.alt;
-        img.src = d.cover;
-      } else {
-        reveal();
-      }
-    }
-
-    rows.forEach((row) => {
-      const i = Number(row.dataset.i);
-      row.addEventListener("mouseenter", () => set(i));
-      row.addEventListener("focus", () => set(i));
-    });
-    set(0);
-
-    // warm the covers one at a time once the page is idle, so every hover
-    // develops instantly instead of waiting on the network
-    addEventListener("load", () => {
-      let i = 0;
-      const warm = () => {
-        if (i >= easel.length) return;
-        const cover = easel[i++].cover;
-        if (!cover) return warm();
-        const im = new Image();
-        im.onload = im.onerror = warm;
-        im.src = cover;
-      };
-      warm();
-    });
-  </script>
+  </section>
 </Shell>

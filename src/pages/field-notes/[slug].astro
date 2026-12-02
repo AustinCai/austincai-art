@@ -1,0 +1,44 @@
+---
+import { render } from "astro:content";
+import Shell from "../../layouts/Shell.astro";
+import { monthYear, trips } from "../../data/entries";
+import { imageUrl } from "../../data/works";
+
+export async function getStaticPaths() {
+  return (await trips()).map((trip) => ({ params: { slug: trip.id }, props: { trip } }));
+}
+
+const { trip } = Astro.props;
+const { Content } = await render(trip);
+---
+
+<Shell
+  title={`${trip.data.title} · Field Notes · Austin Cai`}
+  path={`/field-notes/${trip.id}.html`}
+  description={trip.data.dek}
+  ogImage={imageUrl(trip.data.photos[0].src)}
+  dept="field"
+>
+  <article>
+    <header class="head">
+      <p class="dept-name"><a href="/field-notes.html">Field Notes</a></p>
+      <h1>{trip.data.title}</h1>
+      <p class="meta">
+        {trip.data.place}, {monthYear(trip.data.date)}
+      </p>
+    </header>
+
+    <div class="prose"><Content /></div>
+
+    <div class="photos">
+      {
+        trip.data.photos.map((photo, k) => (
+          <figure class:list={["photo", { wide: photo.wide }]}>
+            <img src={imageUrl(photo.src)} alt={photo.alt} loading={k === 0 ? "eager" : "lazy"} />
+            {photo.caption && <figcaption>{photo.caption}</figcaption>}
+          </figure>
+        ))
+      }
+    </div>
+  </article>
+</Shell>

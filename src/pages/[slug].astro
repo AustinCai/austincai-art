@@ -1,15 +1,14 @@
 ---
-import Print from "../components/Print.astro";
 import Shell from "../layouts/Shell.astro";
-import { imageUrl, num, works, type Work } from "../data/works";
+import { imageUrl, largeUrl, works, type Work } from "../data/works";
 
 export function getStaticPaths() {
   return works.map((work, i) => ({ params: { slug: work.slug }, props: { work, i } }));
 }
 
 const { work, i } = Astro.props as { work: Work; i: number };
-const prevI = (i - 1 + works.length) % works.length;
-const nextI = (i + 1) % works.length;
+const prev = works[(i - 1 + works.length) % works.length];
+const next = works[(i + 1) % works.length];
 const contactSheet = work.slug === "doodles";
 ---
 
@@ -17,46 +16,57 @@ const contactSheet = work.slug === "doodles";
   title={`${work.title} · Austin Cai`}
   path={`/${work.slug}.html`}
   ogImage={work.images[0] && imageUrl(work.images[0].src)}
+  dept="studio"
 >
-  <article class="work">
-    <header class="work-head">
-      <p class="eyebrow">No. {num(i)} — {work.group}</p>
+  <article>
+    <header class="head">
+      <p class="dept-name">
+        <a href={`/studio.html#${work.group.toLowerCase()}`}>Studio, {work.group.toLowerCase()}</a>
+      </p>
       <h1>{work.title}</h1>
       {work.subtitle && <p class="subtitle">“{work.subtitle}”</p>}
-      <p class="medium">{work.medium}</p>
+      <p class="meta">{work.medium}</p>
     </header>
 
     {
       contactSheet ? (
         <div class="sheet">
-          {work.images.map((image, k) => (
-            <a
-              class="cell dev"
-              href={imageUrl(image.full ?? image.src)}
-              data-n={String(k + 1).padStart(2, "0")}
-              title="Open full resolution"
-            >
+          {work.images.map((image) => (
+            <a href={imageUrl(image.full ?? image.src)} title="Open full resolution">
               <img src={imageUrl(image.src)} alt={image.alt} loading="lazy" />
             </a>
           ))}
         </div>
       ) : (
         work.images.length > 0 && (
-          <div class="plates">{work.images.map((image, k) => <Print image={image} eager={k === 0} />)}</div>
+          <div class="plates">
+            {work.images.map((image, k) => (
+              <figure class="plate" id={image.id}>
+                <img src={largeUrl(image)} alt={image.alt} loading={k === 0 ? "eager" : "lazy"} />
+                {(image.caption || image.full) && (
+                  <figcaption>
+                    {image.caption}
+                    {image.caption && image.full && " · "}
+                    {image.full && <a href={imageUrl(image.full)}>Open full resolution</a>}
+                  </figcaption>
+                )}
+              </figure>
+            ))}
+          </div>
         )
       )
     }
 
-    {work.note && <div class="prose" set:html={work.note} />}
+    {work.note && <div class="prose" style="margin-top: 36px" set:html={work.note} />}
 
     {
       work.videos && (
         <div class="films">
           {work.videos.map((id) => (
-            <div class="film dev">
+            <div class="film">
               <iframe
                 src={`https://www.youtube.com/embed/${id}`}
-                title={`${work.title} — video`}
+                title={`${work.title}, video`}
                 loading="lazy"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowfullscreen
@@ -67,9 +77,9 @@ const contactSheet = work.slug === "doodles";
       )
     }
 
-    <nav class="walk" aria-label="Catalogue walk">
-      <a href={`/${works[prevI].slug}.html`} rel="prev">← No. {num(prevI)} · {works[prevI].title}</a>
-      <a href={`/${works[nextI].slug}.html`} rel="next">No. {num(nextI)} · {works[nextI].title} →</a>
+    <nav class="turn" aria-label="More from the studio">
+      <a href={`/${prev.slug}.html`} rel="prev">Previous: {prev.title}</a>
+      <a href={`/${next.slug}.html`} rel="next">Next: {next.title}</a>
     </nav>
   </article>
 </Shell>
