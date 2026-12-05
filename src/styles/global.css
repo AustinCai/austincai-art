@@ -274,12 +274,38 @@ main {
   margin-bottom: 8px;
 }
 
-/* Home: contents --------------------------------------------------------------- */
+/* Home: outside the studio, the departments that aren't art ------------------- */
+
+.elsewhere {
+  margin-top: 88px;
+  border-top: 1px solid var(--ink);
+  padding-top: 22px;
+}
+
+.elsewhere-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  gap: 12px clamp(20px, 4vw, 64px);
+  align-items: baseline;
+  margin-bottom: 28px;
+}
+
+.elsewhere-head h2 {
+  font-size: 34px;
+}
+
+.elsewhere-head .dek {
+  font-size: clamp(19px, 1.8vw, 22px);
+  line-height: 1.45;
+  color: #33332f;
+  margin: 0;
+  max-width: 34em;
+}
 
 .contents {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  border-top: 1px solid var(--ink);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--hair);
 }
 
 .contents > section {
@@ -709,17 +735,18 @@ main {
     grid-template-columns: minmax(0, 1fr);
   }
 
+  .elsewhere-head,
   .contents {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .contents > section {
-    padding: 20px 16px 8px 0;
+    padding: 20px 0 16px;
     border-left: 0;
     border-top: 1px solid var(--hair);
   }
 
-  .contents > section:nth-child(-n + 2) {
+  .contents > section:first-child {
     border-top: 0;
   }
 
@@ -729,15 +756,5 @@ main {
 
   .photos {
     grid-template-columns: minmax(0, 1fr);
-  }
-}
-
-@media (max-width: 480px) {
-  .contents {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .contents > section:nth-child(2) {
-    border-top: 1px solid var(--hair);
   }
 }

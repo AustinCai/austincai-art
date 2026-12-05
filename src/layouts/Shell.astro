@@ -19,8 +19,8 @@ interface Props {
 const { title, path, description, ogImage, dept, cover } = Astro.props;
 
 const departments: { dept: Dept; label: string; href: string }[] = [
-  { dept: "work", label: "Work", href: "/work.html" },
   { dept: "studio", label: "Studio", href: "/studio.html" },
+  { dept: "work", label: "Work", href: "/work.html" },
   { dept: "field", label: "Field Notes", href: "/field-notes.html" },
   { dept: "writing", label: "Writing", href: "/writing.html" },
 ];

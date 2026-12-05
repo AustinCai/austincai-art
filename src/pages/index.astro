@@ -8,7 +8,7 @@ import { coverOf, imageUrl, largeUrl, works } from "../data/works";
 const cover = works.find((work) => work.slug === "seated-series")!;
 const coverLine = "A chair, a toilet and a wheelchair, each tied to its surroundings with string.";
 
-// The works hung under the contents, in this order.
+// The works hung under the cover story, in this order.
 const wall = await Promise.all(
   ["waterbottles", "ambivalent", "neon-form", "as-we-reach"].map(async (slug) => {
     const work = works.find((work) => work.slug === slug)!;
@@ -24,7 +24,7 @@ const now = experience[0];
 <Shell
   title="Austin Cai"
   path="/"
-  description="Austin Cai: work, studio, field notes and writing."
+  description="Austin Cai: art, plus work, field notes and writing."
   ogImage={imageUrl(cover.images[0].src)}
   cover
 >
@@ -46,75 +46,6 @@ const now = experience[0];
     </div>
   </section>
 
-  <div class="contents">
-    <section class="work-dept">
-      <h2><a href="/work.html">Work</a></h2>
-      <p>{now.title} at {now.org}, building its AI platform and agentic products since the pre-seed days.</p>
-      <a class="more" href="/work.html">Read the résumé</a>
-    </section>
-
-    <section class="studio-dept">
-      <h2><a href="/studio.html">Studio</a></h2>
-      <ul>
-        {
-          works.slice(0, 3).map((work) => (
-            <li>
-              <a href={`/${work.slug}.html`}>
-                {work.title}
-                <span class="meta">{work.medium}</span>
-              </a>
-            </li>
-          ))
-        }
-      </ul>
-      <a class="more" href="/studio.html">See all {works.length} works</a>
-    </section>
-
-    <section class="field-dept">
-      <h2><a href="/field-notes.html">Field Notes</a></h2>
-      {
-        latestTrips.length > 0 ? (
-          <ul>
-            {latestTrips.map((trip) => (
-              <li>
-                <a href={`/field-notes/${trip.id}.html`}>
-                  {trip.data.title}
-                  <span class="meta">
-                    {trip.data.place}, {monthYear(trip.data.date)}
-                  </span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        ) : (
-          <p class="quiet">Photographs from the road, with a few lines each. No trips filed yet.</p>
-        )
-      }
-      <a class="more" href="/field-notes.html">Open Field Notes</a>
-    </section>
-
-    <section class="writing-dept">
-      <h2><a href="/writing.html">Writing</a></h2>
-      {
-        latestEssays.length > 0 ? (
-          <ul>
-            {latestEssays.map((essay) => (
-              <li>
-                <a href={`/writing/${essay.id}.html`}>
-                  {essay.data.title}
-                  <span class="meta">{monthYear(essay.data.date)}</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        ) : (
-          <p class="quiet">No essays yet. The first one will run here.</p>
-        )
-      }
-      <a class="more" href="/writing.html">Open Writing</a>
-    </section>
-  </div>
-
   <section class="wall studio-dept">
     <div class="wall-head">
       <h2>From the studio</h2>
@@ -129,6 +60,67 @@ const now = experience[0];
           </a>
         ))
       }
+    </div>
+  </section>
+
+  <section class="elsewhere">
+    <div class="elsewhere-head">
+      <h2>Outside the studio</h2>
+      <p class="dek">
+        Art is what I make on my own time. By day I lead AI engineering at Lumos, and I travel and write when I can.
+        Those live here too.
+      </p>
+    </div>
+    <div class="contents">
+      <section class="work-dept">
+        <h2><a href="/work.html">Work</a></h2>
+        <p>{now.title} at {now.org}, building its AI platform and agentic products since the pre-seed days.</p>
+        <a class="more" href="/work.html">Read the résumé</a>
+      </section>
+
+      <section class="field-dept">
+        <h2><a href="/field-notes.html">Field Notes</a></h2>
+        {
+          latestTrips.length > 0 ? (
+            <ul>
+              {latestTrips.map((trip) => (
+                <li>
+                  <a href={`/field-notes/${trip.id}.html`}>
+                    {trip.data.title}
+                    <span class="meta">
+                      {trip.data.place}, {monthYear(trip.data.date)}
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p class="quiet">Photographs from the road, with a few lines each. No trips filed yet.</p>
+          )
+        }
+        <a class="more" href="/field-notes.html">Open Field Notes</a>
+      </section>
+
+      <section class="writing-dept">
+        <h2><a href="/writing.html">Writing</a></h2>
+        {
+          latestEssays.length > 0 ? (
+            <ul>
+              {latestEssays.map((essay) => (
+                <li>
+                  <a href={`/writing/${essay.id}.html`}>
+                    {essay.data.title}
+                    <span class="meta">{monthYear(essay.data.date)}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p class="quiet">No essays yet. The first one will run here.</p>
+          )
+        }
+        <a class="more" href="/writing.html">Open Writing</a>
+      </section>
     </div>
   </section>
 </Shell>
