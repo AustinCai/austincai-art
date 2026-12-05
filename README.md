@@ -18,14 +18,15 @@ Type is Bodoni Moda, Newsreader and Archivo. No JavaScript.
 
 ## Adding content
 
-- **A trip:** put the photos in `public/images/travel/`, copy
-  `src/content/field-notes/sample-trip.md`, and list the photos at the top.
+- **A trip:** put the photos in `public/images/travel/<trip>/` (resized to
+  about 2000px; photos that pair up side by side look best cropped to 3:4),
+  copy `src/content/field-notes/guatemala.md`, and list the photos at the top.
 - **An essay:** copy `src/content/writing/sample-essay.md`.
 - **The résumé:** fill in the `[BRACKETED]` placeholders in `src/data/career.ts`.
 - **The cover story:** change the slug at the top of `src/pages/index.astro`.
 
 Entries with `draft: true` show under `npm run dev` and are left out of the
-built site. The two sample entries are drafts.
+built site. The Guatemala trip and the sample essay are drafts.
 
 ## Layout
 
