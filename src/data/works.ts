@@ -24,7 +24,7 @@ export interface Work {
   /** the name on the original upload, quoted under the title */
   subtitle?: string;
   medium: string;
-  group: "Installation" | "Illustration" | "Doodles" | "Performance";
+  group: "Painting" | "Installation" | "Illustration" | "Doodles" | "Performance";
   images: Img[];
   /** YouTube ids */
   videos?: string[];
@@ -35,6 +35,30 @@ export interface Work {
 }
 
 export const works: Work[] = [
+  {
+    slug: "plein-air",
+    title: "Plein Air",
+    medium: "paint on canvas panel, 2026",
+    group: "Painting",
+    images: [
+      {
+        src: "painting/beach.jpg",
+        alt: "A painting of a curving beach under a pale blue sky, held up in front of green ice plant",
+      },
+      {
+        src: "painting/surf.jpg",
+        alt: "A painting of grey surf under an overcast sky, held up in front of the same beach",
+      },
+      {
+        src: "painting/garden.jpg",
+        alt: "A painting of a garden path with stepping stones and flowering shrubs, held up in front of the garden",
+      },
+      {
+        src: "painting/cypress.jpg",
+        alt: "A painting of cypress trees above a hillside, held up in front of the trees it shows",
+      },
+    ],
+  },
   {
     slug: "seated-series",
     title: "Seated Series",

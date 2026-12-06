@@ -425,6 +425,13 @@ main {
   content: none;
 }
 
+/* on wide screens the home row stays one row, every cover shrinking together */
+@media (min-width: 861px) {
+  .shelf.one-row {
+    flex-wrap: nowrap;
+  }
+}
+
 /* Department and article heads ------------------------------------------------------ */
 
 .head {

@@ -10,7 +10,7 @@ const coverLine = "A chair, a toilet and a wheelchair, each tied to its surround
 
 // The works hung under the cover story, in this order.
 const wall = await Promise.all(
-  ["waterbottles", "ambivalent", "neon-form", "as-we-reach"].map(async (slug) => {
+  ["plein-air", "waterbottles", "ambivalent", "as-we-reach"].map(async (slug) => {
     const work = works.find((work) => work.slug === slug)!;
     return { work, cover: await coverOf(work) };
   }),
