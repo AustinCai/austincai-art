@@ -26,7 +26,7 @@ Type is Bodoni Moda, Newsreader and Archivo. No JavaScript.
 - **The cover story:** change the slug at the top of `src/pages/index.astro`.
 
 Entries with `draft: true` show under `npm run dev` and are left out of the
-built site. The Guatemala trip and the sample essay are drafts.
+built site. The sample essay is a draft.
 
 ## Layout
 

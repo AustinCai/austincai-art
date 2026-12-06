@@ -2,7 +2,6 @@
 title: Ruins and Volcanos
 place: Guatemala
 date: 2026-11-26
-draft: true
 photos:
   - src: travel/guatemala/acatenango-dawn.jpg
     alt: Austin in a wool hat at dawn on Acatenango, with Fuego's cone and a plume of ash behind him
