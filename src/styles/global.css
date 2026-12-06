@@ -769,3 +769,12 @@ main {
 .colophon a { text-decoration: none; color: var(--soft); }
 .colophon a:hover { color: var(--ink); }
 .entries, .ledger, .empty { border-top-width: 1px; }
+
+/* About ---------------------------------------------------------------------- */
+.about { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; padding-top: 40px; }
+.about .head { padding-top: 24px; }
+.portrait { width: 100%; max-width: 420px; }
+@media (min-width: 860px) {
+  .about { grid-template-columns: 380px minmax(0, 1fr); gap: 56px; align-items: start; }
+  .about .head { padding-top: 0; }
+}

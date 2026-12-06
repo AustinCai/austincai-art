@@ -2,7 +2,10 @@
 import Shell from "../layouts/Shell.astro";
 ---
 
-<Shell title="About · Austin Cai" path="/about.html" description="About Austin Cai.">
+<Shell title="About · Austin Cai" path="/about.html" description="About Austin Cai." ogImage="/images/about/austin.jpg">
+  <div class="about">
+  <img class="portrait" src="/images/about/austin.jpg" alt="Austin smiling on a mountaintop, with islands and water behind him" width="832" height="794" />
+  <div>
   <header class="head">
     <h1>Hi, I’m Austin</h1>
     <p class="dek">AI Engineering lead with a granola and artistic side.</p>
@@ -10,14 +13,13 @@ import Shell from "../layouts/Shell.astro";
 
   <div class="prose">
     <p>
-      This site has four departments. <a href="/work.html">Work</a> is the day job,
-      <a href="/studio.html">Studio</a> is the art, <a href="/field-notes.html">Field Notes</a> is travel
+      This site has four departments. <a href="/work.html">Work</a> is the day job, <a href="/studio.html">Studio</a> is the art, <a href="/field-notes.html">Field Notes</a> is travel
       photography, and <a href="/writing.html">Writing</a> is where essays go.
     </p>
     <p>
-      Find me on <a href="https://www.linkedin.com/in/austinscai/" rel="me noopener">LinkedIn</a>,
-      <a href="https://www.instagram.com/austins.cai/" rel="me noopener">Instagram</a> and
-      <a href="https://www.facebook.com/austin.cai.7" rel="me noopener">Facebook</a>.
+      Find me on <a href="https://www.linkedin.com/in/austinscai/" rel="me noopener">LinkedIn</a>, <a href="https://www.instagram.com/austins.cai/" rel="me noopener">Instagram</a> and <a href="https://www.facebook.com/austin.cai.7" rel="me noopener">Facebook</a>.
     </p>
+  </div>
+  </div>
   </div>
 </Shell>
