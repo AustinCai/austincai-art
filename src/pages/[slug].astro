@@ -20,9 +20,6 @@ const contactSheet = work.slug === "doodles";
 >
   <article>
     <header class="head">
-      <p class="dept-name">
-        <a href={`/studio.html#${work.group.toLowerCase()}`}>Studio, {work.group.toLowerCase()}</a>
-      </p>
       <h1>{work.title}</h1>
       {work.subtitle && <p class="subtitle">“{work.subtitle}”</p>}
       <p class="meta">{work.medium}</p>
@@ -42,14 +39,10 @@ const contactSheet = work.slug === "doodles";
           <div class="plates">
             {work.images.map((image, k) => (
               <figure class="plate" id={image.id}>
-                <img src={largeUrl(image)} alt={image.alt} loading={k === 0 ? "eager" : "lazy"} />
-                {(image.caption || image.full) && (
-                  <figcaption>
-                    {image.caption}
-                    {image.caption && image.full && " · "}
-                    {image.full && <a href={imageUrl(image.full)}>Open full resolution</a>}
-                  </figcaption>
-                )}
+                <a href={imageUrl(image.full ?? image.src)}>
+                  <img src={largeUrl(image)} alt={image.alt} loading={k === 0 ? "eager" : "lazy"} />
+                </a>
+                {image.caption && <figcaption>{image.caption}</figcaption>}
               </figure>
             ))}
           </div>
@@ -78,8 +71,8 @@ const contactSheet = work.slug === "doodles";
     }
 
     <nav class="turn" aria-label="More from the studio">
-      <a href={`/${prev.slug}.html`} rel="prev">Previous: {prev.title}</a>
-      <a href={`/${next.slug}.html`} rel="next">Next: {next.title}</a>
+      <a href={`/${prev.slug}.html`} rel="prev"><span>Previous</span> {prev.title}</a>
+      <a href={`/${next.slug}.html`} rel="next"><span>Next</span> {next.title}</a>
     </nav>
   </article>
 </Shell>

@@ -19,7 +19,6 @@ const { Content } = await render(essay);
 >
   <article>
     <header class="head">
-      <p class="dept-name"><a href="/writing.html">Writing</a></p>
       <h1>{essay.data.title}</h1>
       {essay.data.dek && <p class="dek">{essay.data.dek}</p>}
       <p class="meta">{monthYear(essay.data.date)}</p>

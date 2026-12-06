@@ -758,3 +758,14 @@ main {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Quieter subpages ------------------------------------------------------- */
+.head { padding: 40px 0 32px; gap: 14px; }
+.head h1 { font-size: clamp(44px, 6.5vw, 84px); }
+.turn { border-top: 0; margin-top: 48px; color: var(--soft); font-size: 14px; }
+.turn span { color: var(--soft); margin-right: 4px; }
+.colophon { margin-top: 72px; padding-bottom: 28px; }
+.colophon-in { border-top: 1px solid var(--hair); justify-content: flex-end; padding-top: 6px; }
+.colophon a { text-decoration: none; color: var(--soft); }
+.colophon a:hover { color: var(--ink); }
+.entries, .ledger, .empty { border-top-width: 1px; }
