@@ -864,16 +864,3 @@ main {
     font-size: 19px;
   }
 }
-
-/* Two photos side by side in an essay, sized to share one height. */
-.prose .photo-pair {
-  display: flex;
-  gap: 12px;
-  margin: 2em 0;
-}
-
-.prose .photo-pair img {
-  flex: var(--r) 1 0;
-  min-width: 0;
-  height: auto;
-}
