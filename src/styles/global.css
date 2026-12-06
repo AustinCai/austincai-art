@@ -430,6 +430,10 @@ main {
   .shelf.one-row {
     flex-wrap: nowrap;
   }
+  /* narrow covers keep their titles inside their own width */
+  .shelf.one-row h3 {
+    font-size: clamp(18px, 1.75vw, 25px);
+  }
 }
 
 /* Department and article heads ------------------------------------------------------ */
@@ -733,7 +737,10 @@ main {
   }
 
   .shelf {
-    --h: 150px;
+    --h: 180px;
+  }
+  .shelf h3 {
+    font-size: 21px;
   }
 
   .cover-lines,
@@ -784,4 +791,72 @@ main {
 @media (min-width: 860px) {
   .about { grid-template-columns: 380px minmax(0, 1fr); gap: 56px; align-items: start; }
   .about .head { padding-top: 0; }
+}
+
+/* Phones ------------------------------------------------------------------------- */
+@media (max-width: 860px) {
+  /* the home row becomes a strip you swipe, every cover at one height */
+  .shelf.one-row {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 14px;
+    margin-right: calc(-1 * var(--gutter));
+    padding-right: var(--gutter);
+    scrollbar-width: none;
+  }
+  .shelf.one-row > a {
+    flex: none;
+    width: calc(var(--r) * 240px);
+    scroll-snap-align: start;
+  }
+  .shelf.one-row h3 {
+    font-size: 21px;
+  }
+
+  .group {
+    padding-bottom: 32px;
+  }
+  .cover {
+    padding-bottom: 8px;
+  }
+  .elsewhere {
+    margin-top: 56px;
+  }
+  .head {
+    padding: 28px 0 24px;
+  }
+  .ledger {
+    margin-top: 12px;
+  }
+  .turn {
+    margin-top: 36px;
+  }
+  .colophon {
+    margin-top: 56px;
+  }
+}
+
+@media (max-width: 600px) {
+  /* the studio lists one work per line, each at its own proportions, none taller than 380px */
+  .shelf:not(.one-row) {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 32px;
+  }
+  .shelf:not(.one-row) > a {
+    flex: none;
+  }
+  .shelf:not(.one-row) img {
+    width: min(100%, calc(var(--r) * 380px));
+  }
+  .shelf:not(.one-row)::after {
+    content: none;
+  }
+  .shelf h3 {
+    font-size: 23px;
+  }
+  .prose {
+    font-size: 19px;
+  }
 }
