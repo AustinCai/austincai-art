@@ -638,6 +638,10 @@ main {
   padding: 0.1em 0.3em;
 }
 
+.prose.essay > p:first-of-type {
+  display: flow-root; /* a one-line opening still clears its drop cap */
+}
+
 .prose.essay > p:first-of-type::first-letter {
   font: 800 4.6em/0.78 var(--display);
   float: left;
@@ -859,4 +863,17 @@ main {
   .prose {
     font-size: 19px;
   }
+}
+
+/* Two photos side by side in an essay, sized to share one height. */
+.prose .photo-pair {
+  display: flex;
+  gap: 12px;
+  margin: 2em 0;
+}
+
+.prose .photo-pair img {
+  flex: var(--r) 1 0;
+  min-width: 0;
+  height: auto;
 }
