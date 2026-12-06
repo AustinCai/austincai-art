@@ -1,11 +1,11 @@
 // Builds public/images/web/: the copies of the art the site displays.
 //
 // Many uploads carry a black frame baked into the file, uneven from side to
-// side. Each copy has that frame trimmed and redrawn at one even width: the
-// width of the gutters between the panels of a composite, so frame and gutters
-// match, or a set share of the long side when there are no gutters. A work
+// side. Each copy has that frame trimmed and redrawn at one even width, a set
+// share of the short side, so works sharing a row on the studio page (where
+// they're scaled to one height) show frames of the same weight. A work
 // photographed on a black ground (the frame is really the backdrop) is trimmed
-// to the object and given a wider even margin, so the object sits centred.
+// to the object and given the same margin, so the object sits centred.
 // Copies are JPEGs at most 2000px on the long side; the originals in
 // public/images/ are never touched.
 //
@@ -19,8 +19,7 @@ const DARK = 40; // a pixel is frame if every channel is below this
 const LINE = 0.97; // a row or column is frame if this share of it is dark
 const GROUND = 0.6; // past the frame, edges this dark mean an object on a black ground
 const INSET = 2; // extra pixels taken past a frame, to drop JPEG ringing at its edge
-const MARGIN = 0.08; // the even margin around an object on a black ground, of its long side
-const BORDER = 0.02; // the redrawn frame when a work has no gutters, of its long side
+const FRAME = 0.043; // the redrawn frame or margin, of the short side
 const THIN = 0.01; // a frame thinner than this share of the long side is an edge artifact, not a frame
 
 const paths = new Set();
@@ -70,26 +69,8 @@ for (const path of paths) {
     if (right < w - 1) right -= INSET;
   }
 
-  // the widest run of all-dark lines inside the trimmed box: a composite's gutter
-  const gutter = () => {
-    let best = 0;
-    for (const [from, to, dark] of [
-      [top, bottom, row],
-      [left, right, col],
-    ]) {
-      let run = 0;
-      for (let k = from; k <= to; k++) {
-        run = dark(k) >= LINE ? run + 1 : 0;
-        best = Math.max(best, run);
-      }
-    }
-    return best;
-  };
-
-  const long = Math.max(right - left + 1, bottom - top + 1);
-  let pad = 0;
-  if (onGround) pad = Math.round(MARGIN * long);
-  else if (realFrame) pad = gutter() || Math.round(BORDER * long);
+  const short = Math.min(right - left + 1, bottom - top + 1);
+  const pad = onGround || realFrame ? Math.round(FRAME * short) : 0;
 
   // Each step is written out before the next: sharp otherwise runs resize
   // before extend, whatever order the calls are made in, and the margin would
