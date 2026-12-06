@@ -42,12 +42,12 @@ export const works: Work[] = [
     group: "Painting",
     images: [
       {
-        src: "painting/beach.jpg",
-        alt: "A painting of a curving beach under a pale blue sky, held up in front of green ice plant",
+        src: "painting/surf.jpg",
+        alt: "A painting of grey surf under an overcast sky, held up in front of the beach it shows",
       },
       {
-        src: "painting/surf.jpg",
-        alt: "A painting of grey surf under an overcast sky, held up in front of the same beach",
+        src: "painting/beach.jpg",
+        alt: "A painting of a curving beach under a pale blue sky, held up in front of green ice plant",
       },
       {
         src: "painting/garden.jpg",
