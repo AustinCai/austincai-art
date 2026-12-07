@@ -1,9 +1,40 @@
 ---
 import Shell from "../layouts/Shell.astro";
-import { coverOf, imageUrl, works } from "../data/works";
+import { coverOf, displayUrl, imageUrl, ratioOf, works } from "../data/works";
+
+interface Item {
+  href: string;
+  src: string;
+  alt: string;
+  ratio: number;
+  title?: string;
+  medium?: string;
+}
 
 const groups = [...new Set(works.map((work) => work.group))];
-const shelf = await Promise.all(works.map(async (work) => ({ work, cover: await coverOf(work) })));
+const rows = await Promise.all(
+  groups.map(async (group): Promise<{ group: string; medium?: string; items: Item[] }> => {
+    const members = works.filter((work) => work.group === group);
+    const [only] = members;
+    // A group that is one work with several images hangs each image, not a lone cover.
+    if (members.length === 1 && only.images.length > 1) {
+      const items = only.images.map(async (image) => ({
+        href: `/${only.slug}.html`,
+        src: displayUrl(image.src),
+        alt: image.alt,
+        ratio: await ratioOf(image.src),
+      }));
+      return { group, medium: only.medium, items: await Promise.all(items) };
+    }
+    const items = members.map(async (work) => ({
+      href: `/${work.slug}.html`,
+      ...(await coverOf(work)),
+      title: work.title,
+      medium: work.medium,
+    }));
+    return { group, items: await Promise.all(items) };
+  }),
+);
 ---
 
 <Shell
@@ -13,25 +44,21 @@ const shelf = await Promise.all(works.map(async (work) => ({ work, cover: await 
   ogImage={imageUrl(works[0].images[0].src)}
   dept="studio"
 >
-  <header class="head">
-    <h1>Things made by hand</h1>
-  </header>
+  <h1 class="visually-hidden">Studio</h1>
 
   {
-    groups.map((group) => (
+    rows.map(({ group, medium, items }) => (
       <section class="group" id={group.toLowerCase()}>
         <h2>{group}</h2>
-        <div class="shelf">
-          {shelf.map(
-            ({ work, cover }) =>
-              work.group === group && (
-                <a href={`/${work.slug}.html`} style={`--r: ${cover.ratio.toFixed(3)}`}>
-                  <img src={cover.src} alt={cover.alt} loading="lazy" />
-                  <h3>{work.title}</h3>
-                  <p class="meta">{work.medium}</p>
-                </a>
-              ),
-          )}
+        {medium && <p class="meta">{medium}</p>}
+        <div class="shelf strip">
+          {items.map((item) => (
+            <a href={item.href} style={`--r: ${item.ratio.toFixed(3)}`}>
+              <img src={item.src} alt={item.alt} loading="lazy" />
+              {item.title && <h3>{item.title}</h3>}
+              {item.medium && <p class="meta">{item.medium}</p>}
+            </a>
+          ))}
         </div>
       </section>
     ))

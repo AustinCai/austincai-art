@@ -314,6 +314,11 @@ export async function coverOf(work: Work) {
       ratio: 16 / 9,
     };
   }
-  const { width, height } = await imageMetadata(await readFile(`public/images/${webPath(cover)}`));
-  return { src: displayUrl(cover), alt: work.images[0].alt, ratio: width / height };
+  return { src: displayUrl(cover), alt: work.images[0].alt, ratio: await ratioOf(cover) };
+}
+
+/** width / height of an image's display copy */
+export async function ratioOf(src: string) {
+  const { width, height } = await imageMetadata(await readFile(`public/images/${webPath(src)}`));
+  return width / height;
 }

@@ -385,20 +385,35 @@ main {
   margin-bottom: 20px;
 }
 
-/* A shelf: covers in rows that share one height, each at its own proportions.
-   Every item carries --r, its width / height. */
+/* A shelf: one row of covers that share one height, each at its own
+   proportions. Every item carries --r, its width / height. On the home page
+   the covers shrink together to fit the row. */
 
 .shelf {
-  --h: 220px;
   display: flex;
-  flex-wrap: wrap;
-  gap: 36px 24px;
+  gap: 24px;
 }
 
 .shelf > a {
-  flex: var(--r) 1 calc(var(--r) * var(--h));
+  flex: var(--r) 1 0;
   min-width: 0;
   text-decoration: none;
+}
+
+/* The studio's rows hold every cover at --h and scroll sideways past the
+   page's edge. */
+.shelf.strip {
+  --h: 260px;
+  overflow-x: auto;
+  margin-right: calc(-1 * var(--gutter));
+  padding: 0 var(--gutter) 14px 0;
+  scrollbar-width: thin;
+  scrollbar-color: var(--hair) transparent;
+}
+
+.shelf.strip > a {
+  flex: none;
+  width: calc(var(--r) * var(--h));
 }
 
 .shelf img {
@@ -416,16 +431,6 @@ main {
   margin-top: 5px;
 }
 
-/* keeps a short last row at its natural height instead of stretching it */
-.shelf::after {
-  content: "";
-  flex: 100 1 0;
-}
-
-.shelf.one-row::after {
-  content: none;
-}
-
 /* On the home row, a work whose file has no black frame gets one drawn at the
    weight prepare_images.mjs bakes into the others: 4.3% of the row's height. */
 .shelf.one-row > a {
@@ -436,11 +441,7 @@ main {
   border: calc(4.3cqw / var(--r)) solid var(--ink);
 }
 
-/* on wide screens the home row stays one row, every cover shrinking together */
 @media (min-width: 861px) {
-  .shelf.one-row {
-    flex-wrap: nowrap;
-  }
   /* narrow covers keep their titles inside their own width */
   .shelf.one-row h3 {
     font-size: clamp(18px, 1.75vw, 25px);
@@ -541,9 +542,28 @@ main {
   padding: 22px 0 44px;
 }
 
+/* the header's rule already sits above the first group */
+.group:first-of-type {
+  border-top: 0;
+}
+
 .group > h2 {
-  font-size: 34px;
+  font-size: clamp(38px, 4vw, 52px);
+  letter-spacing: -0.03em;
   margin-bottom: 22px;
+}
+
+.group > .meta {
+  margin: -14px 0 22px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 /* A studio work ---------------------------------------------------------------------------- */
@@ -751,9 +771,6 @@ main {
     font-size: 18px;
   }
 
-  .shelf {
-    --h: 180px;
-  }
   .shelf h3 {
     font-size: 21px;
   }
@@ -812,7 +829,6 @@ main {
 @media (max-width: 860px) {
   /* the home row becomes a strip you swipe, every cover at one height */
   .shelf.one-row {
-    flex-wrap: nowrap;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
     gap: 14px;
@@ -827,6 +843,12 @@ main {
   }
   .shelf.one-row h3 {
     font-size: 21px;
+  }
+
+  .shelf.strip {
+    --h: 220px;
+    gap: 14px;
+    scrollbar-width: none;
   }
 
   .group {
@@ -853,21 +875,6 @@ main {
 }
 
 @media (max-width: 600px) {
-  /* the studio lists one work per line, each at its own proportions, none taller than 380px */
-  .shelf:not(.one-row) {
-    flex-direction: column;
-    flex-wrap: nowrap;
-    gap: 32px;
-  }
-  .shelf:not(.one-row) > a {
-    flex: none;
-  }
-  .shelf:not(.one-row) img {
-    width: min(100%, calc(var(--r) * 380px));
-  }
-  .shelf:not(.one-row)::after {
-    content: none;
-  }
   .shelf h3 {
     font-size: 23px;
   }
