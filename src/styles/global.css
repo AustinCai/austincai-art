@@ -50,6 +50,31 @@ a:hover {
   color: var(--red);
 }
 
+/* Only running text shows the text cursor. Heads, labels and the page's
+   furniture show the arrow, and everything inside a link shows the hand. */
+body {
+  cursor: default;
+}
+
+p,
+li,
+figcaption,
+.prose {
+  cursor: text;
+}
+
+.meta,
+.years,
+.role,
+.subtitle,
+.draft-flag {
+  cursor: default;
+}
+
+a[href] * {
+  cursor: pointer;
+}
+
 :focus-visible {
   outline: 2px solid var(--red);
   outline-offset: 3px;
