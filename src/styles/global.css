@@ -157,8 +157,9 @@ main {
   text-decoration: none;
 }
 
+.nameplate,
 .nameplate:hover {
-  color: var(--ink);
+  color: var(--red);
 }
 
 .top nav {
@@ -416,6 +417,24 @@ main {
   width: calc(var(--r) * var(--h));
 }
 
+/* A category's own page wraps its covers over as many rows as it takes, each
+   row at about --h. */
+.shelf.wrap {
+  --h: 300px;
+  flex-wrap: wrap;
+  gap: 36px 24px;
+}
+
+.shelf.wrap > a {
+  flex: var(--r) 1 calc(var(--r) * var(--h));
+}
+
+/* keeps a short last row at its natural height instead of stretching it */
+.shelf.wrap::after {
+  content: "";
+  flex: 100 1 0;
+}
+
 .shelf img {
   width: 100%;
   aspect-ratio: var(--r);
@@ -551,6 +570,10 @@ main {
   font-size: clamp(38px, 4vw, 52px);
   letter-spacing: -0.03em;
   margin-bottom: 22px;
+}
+
+.group > h2 a {
+  text-decoration: none;
 }
 
 .group > .meta {
@@ -843,6 +866,10 @@ main {
   }
   .shelf.one-row h3 {
     font-size: 21px;
+  }
+
+  .shelf.wrap {
+    --h: 200px;
   }
 
   .shelf.strip {

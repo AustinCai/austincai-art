@@ -75,10 +75,11 @@ npm run check    # typecheck
 published. Any existing link or bookmark keeps working. Renaming a slug in
 `src/data/works.ts` changes its URL, so don't, unless you want to break those.
 
-Five old URLs no longer have their own page and are emitted as meta-refresh
+Three old URLs no longer have their own page and are emitted as meta-refresh
 redirects instead: `/seated-one.html`, `/seated-two.html`, `/seated-three.html`
-land on their anchor inside `/seated-series.html`; `/installation.html` and
-`/illustration.html` land on the matching group on `/studio.html`.
+land on their anchor inside `/seated-series.html`. `/installation.html` and
+`/illustration.html` each show one studio category in full; the studio index
+links to them from the category's title.
 
 `/no.html` is unlinked. It was the old site's "No LinkedIn. Just art." joke;
 the address still works and now points at the Work page.

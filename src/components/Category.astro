@@ -1,0 +1,39 @@
+---
+// One studio category on a page of its own: every work, wrapped over as many
+// rows as it takes. The studio index links here from the category's title.
+import Shell from "../layouts/Shell.astro";
+import { coverOf, works, type Work } from "../data/works";
+
+interface Props {
+  group: Work["group"];
+}
+
+const { group } = Astro.props;
+const shelf = await Promise.all(
+  works.filter((work) => work.group === group).map(async (work) => ({ work, cover: await coverOf(work) })),
+);
+---
+
+<Shell
+  title={`${group} · Austin Cai`}
+  path={`/${group.toLowerCase()}.html`}
+  description={`${group} by Austin Cai.`}
+  ogImage={shelf[0].cover.src}
+  dept="studio"
+>
+  <header class="head">
+    <h1>{group}</h1>
+  </header>
+
+  <div class="shelf wrap">
+    {
+      shelf.map(({ work, cover }) => (
+        <a href={`/${work.slug}.html`} style={`--r: ${cover.ratio.toFixed(3)}`}>
+          <img src={cover.src} alt={cover.alt} loading="lazy" />
+          <h3>{work.title}</h3>
+          <p class="meta">{work.medium}</p>
+        </a>
+      ))
+    }
+  </div>
+</Shell>

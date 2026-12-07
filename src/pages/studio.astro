@@ -13,7 +13,7 @@ interface Item {
 
 const groups = [...new Set(works.map((work) => work.group))];
 const rows = await Promise.all(
-  groups.map(async (group): Promise<{ group: string; medium?: string; items: Item[] }> => {
+  groups.map(async (group): Promise<{ group: string; href?: string; medium?: string; items: Item[] }> => {
     const members = works.filter((work) => work.group === group);
     const [only] = members;
     // A group that is one work with several images hangs each image, not a lone cover.
@@ -24,7 +24,7 @@ const rows = await Promise.all(
         alt: image.alt,
         ratio: await ratioOf(image.src),
       }));
-      return { group, medium: only.medium, items: await Promise.all(items) };
+      return { group, href: `/${only.slug}.html`, medium: only.medium, items: await Promise.all(items) };
     }
     const items = members.map(async (work) => ({
       href: `/${work.slug}.html`,
@@ -32,7 +32,9 @@ const rows = await Promise.all(
       title: work.title,
       medium: work.medium,
     }));
-    return { group, items: await Promise.all(items) };
+    // a category of several works has a page of its own (components/Category.astro)
+    const href = members.length > 1 ? `/${group.toLowerCase()}.html` : undefined;
+    return { group, href, items: await Promise.all(items) };
   }),
 );
 ---
@@ -47,14 +49,14 @@ const rows = await Promise.all(
   <h1 class="visually-hidden">Studio</h1>
 
   {
-    rows.map(({ group, medium, items }) => (
+    rows.map(({ group, href, medium, items }) => (
       <section class="group" id={group.toLowerCase()}>
-        <h2>{group}</h2>
+        <h2>{href ? <a href={href}>{group}</a> : group}</h2>
         {medium && <p class="meta">{medium}</p>}
         <div class="shelf strip">
-          {items.map((item) => (
+          {items.map((item, k) => (
             <a href={item.href} style={`--r: ${item.ratio.toFixed(3)}`}>
-              <img src={item.src} alt={item.alt} loading="lazy" />
+              <img src={item.src} alt={item.alt} loading={k < 4 ? "eager" : "lazy"} />
               {item.title && <h3>{item.title}</h3>}
               {item.medium && <p class="meta">{item.medium}</p>}
             </a>
