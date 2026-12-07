@@ -1,6 +1,6 @@
 /* The Periodical. The site is a magazine with four departments: Work, Studio,
    Field Notes and Writing. White paper, black ink, a Didone nameplate, and one
-   spot colour per department, used only to say which department you are in. */
+   spot colour, red, for labels and for where you are. */
 
 :root {
   --paper: #fcfcfa;
@@ -8,10 +8,7 @@
   --soft: #55554f;
   --hair: #d9d9d2;
   --tint: #f0f0ea;
-  --work: #1f3fd1;
-  --studio: #c93518;
-  --field: #11734a;
-  --writing: #7a2a8c;
+  --red: #c93518;
   --display: "Bodoni Moda", "Bodoni 72", Didot, serif;
   --text: "Newsreader", Georgia, serif;
   --label: "Archivo", "Helvetica Neue", Arial, sans-serif;
@@ -50,11 +47,11 @@ a {
 }
 
 a:hover {
-  color: var(--dept, var(--work));
+  color: var(--red);
 }
 
 :focus-visible {
-  outline: 2px solid var(--dept, var(--work));
+  outline: 2px solid var(--red);
   outline-offset: 3px;
 }
 
@@ -97,29 +94,6 @@ main {
   max-width: var(--page);
   margin: 0 auto;
   padding: 0 var(--gutter);
-}
-
-/* Each department sets --dept; everything coloured inside follows it. */
-.work-dept {
-  --dept: var(--work);
-}
-.studio-dept {
-  --dept: var(--studio);
-}
-.field-dept {
-  --dept: var(--field);
-}
-.writing-dept {
-  --dept: var(--writing);
-}
-
-.dept-name {
-  font: 700 14px/1.2 var(--label);
-  color: var(--dept);
-}
-
-.dept-name a {
-  text-decoration: none;
 }
 
 .meta {
@@ -177,8 +151,8 @@ main {
 
 .top nav a:hover,
 .top nav a[aria-current="page"] {
-  color: var(--dept);
-  border-bottom-color: var(--dept);
+  color: var(--red);
+  border-bottom-color: var(--red);
 }
 
 .top-rule {
@@ -260,11 +234,14 @@ main {
   font-size: clamp(48px, 8vw, 112px);
   letter-spacing: -0.035em;
   line-height: 0.92;
-  margin-top: 10px;
 }
 
 .cover-lines h2 a {
   text-decoration: none;
+}
+
+.cover-lines .meta {
+  color: var(--red);
 }
 
 .cover-lines .dek {
@@ -286,12 +263,15 @@ main {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
   gap: 12px clamp(20px, 4vw, 64px);
-  align-items: baseline;
+  align-items: center;
   margin-bottom: 28px;
 }
 
+/* "From the studio" and "Outside the studio" head the home page's two halves */
+.wall-head h2,
 .elsewhere-head h2 {
-  font-size: 34px;
+  font-size: clamp(38px, 4vw, 52px);
+  letter-spacing: -0.03em;
 }
 
 .elsewhere-head .dek {
@@ -326,8 +306,8 @@ main {
 }
 
 .contents h2 {
-  font-size: 34px;
-  color: var(--dept);
+  font-size: 28px;
+  color: var(--red);
 }
 
 .contents h2 a {
@@ -380,10 +360,6 @@ main {
   margin-bottom: 20px;
 }
 
-.wall-head h2 {
-  font-size: 34px;
-}
-
 /* A shelf: covers in rows that share one height, each at its own proportions.
    Every item carries --r, its width / height. */
 
@@ -423,6 +399,16 @@ main {
 
 .shelf.one-row::after {
   content: none;
+}
+
+/* On the home row, a work whose file has no black frame gets one drawn at the
+   weight prepare_images.mjs bakes into the others: 4.3% of the row's height. */
+.shelf.one-row > a {
+  container-type: inline-size;
+}
+
+.shelf.one-row img.framed {
+  border: calc(4.3cqw / var(--r)) solid var(--ink);
 }
 
 /* on wide screens the home row stays one row, every cover shrinking together */
@@ -512,7 +498,7 @@ main {
 }
 
 .ledger-row .points li::marker {
-  color: var(--dept);
+  color: var(--red);
 }
 
 .ledger-row .meta {
@@ -629,7 +615,7 @@ main {
 }
 
 .prose a {
-  color: var(--dept, var(--ink));
+  color: var(--red);
 }
 
 .prose code {
@@ -646,7 +632,7 @@ main {
   font: 800 4.6em/0.78 var(--display);
   float: left;
   padding: 0.08em 0.1em 0 0;
-  color: var(--dept);
+  color: var(--red);
 }
 
 /* Field notes and writing lists ----------------------------------------------------------------- */

@@ -10,7 +10,7 @@ interface Props {
   description?: string;
   /** absolute-from-root image path for social cards */
   ogImage?: string;
-  /** the department this page belongs to; colours the page and marks the nav */
+  /** the department this page belongs to; marks the nav */
   dept?: Dept;
   /** the home page prints the name as its masthead instead of in the header */
   cover?: boolean;
@@ -52,13 +52,13 @@ const favicon =
       href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,800;1,6..96,500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap"
     />
   </head>
-  <body class={dept && `${dept}-dept`}>
+  <body>
     <header class="top">
       {cover ? <span class="meta">{printed}</span> : <a class="nameplate" href="/">Austin Cai</a>}
       <nav aria-label="Departments">
         {
           departments.map((d) => (
-            <a class={`${d.dept}-dept`} href={d.href} aria-current={d.dept === dept ? "page" : undefined}>
+            <a href={d.href} aria-current={d.dept === dept ? "page" : undefined}>
               {d.label}
             </a>
           ))

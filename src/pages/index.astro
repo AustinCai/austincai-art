@@ -9,6 +9,8 @@ const cover = works.find((work) => work.slug === "seated-series")!;
 const coverLine = "A chair, a toilet and a wheelchair, each tied to its surroundings with string.";
 
 // The works hung under the cover story, in this order.
+// These two files carry no black frame of their own, so the row draws one.
+const unframed = new Set(["plein-air", "ambivalent"]);
 const wall = await Promise.all(
   ["plein-air", "waterbottles", "ambivalent", "as-we-reach"].map(async (slug) => {
     const work = works.find((work) => work.slug === slug)!;
@@ -30,15 +32,12 @@ const now = experience[0];
 >
   <h1 class="masthead">Austin Cai</h1>
 
-  <section class="cover studio-dept">
+  <section class="cover">
     <a href={`/${cover.slug}.html`}>
       <img src={largeUrl(cover.images[0])} alt={cover.images[0].alt} />
     </a>
     <div class="cover-lines">
-      <div>
-        <p class="dept-name">On the cover, from the studio</p>
-        <h2><a href={`/${cover.slug}.html`}>{cover.title}</a></h2>
-      </div>
+      <h2><a href={`/${cover.slug}.html`}>{cover.title}</a></h2>
       <div>
         <p class="dek">{coverLine}</p>
         <p class="meta">{cover.medium}</p>
@@ -46,7 +45,7 @@ const now = experience[0];
     </div>
   </section>
 
-  <section class="wall studio-dept">
+  <section class="wall">
     <div class="wall-head">
       <h2>From the studio</h2>
       <a class="more" href="/studio.html">See all {works.length} works</a>
@@ -55,7 +54,7 @@ const now = experience[0];
       {
         wall.map(({ work, cover }) => (
           <a href={`/${work.slug}.html`} style={`--r: ${cover.ratio.toFixed(3)}`}>
-            <img src={cover.src} alt={cover.alt} loading="lazy" />
+            <img class={unframed.has(work.slug) ? "framed" : undefined} src={cover.src} alt={cover.alt} loading="lazy" />
             <h3>{work.title}</h3>
           </a>
         ))
@@ -72,13 +71,13 @@ const now = experience[0];
       </p>
     </div>
     <div class="contents">
-      <section class="work-dept">
+      <section>
         <h2><a href="/work.html">Work</a></h2>
         <p>{now.title} at {now.org}, building its AI platform and agentic products since the pre-seed days.</p>
         <a class="more" href="/work.html">Read the résumé</a>
       </section>
 
-      <section class="field-dept">
+      <section>
         <h2><a href="/field-notes.html">Field Notes</a></h2>
         {
           latestTrips.length > 0 ? (
@@ -101,7 +100,7 @@ const now = experience[0];
         <a class="more" href="/field-notes.html">Open Field Notes</a>
       </section>
 
-      <section class="writing-dept">
+      <section>
         <h2><a href="/writing.html">Writing</a></h2>
         {
           latestEssays.length > 0 ? (
